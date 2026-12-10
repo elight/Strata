@@ -1,0 +1,1703 @@
+apps/desktop/scripts/app-close-matrix.py:337:31: E702 Multiple statements on one line (semicolon)
+apps/desktop/scripts/stage-control.py:183:9: F841 Local variable `keep` is assigned to but never used
+apps/host/audit-fixes/apply-chat.py:2:3: F821 Undefined name `root`
+apps/host/audit-fixes/apply-chat.py:2:45: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-chat.py:2:61: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-chat.py:2:150: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-chat.py:3:49: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-chat.py:3:101: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-chat.py:4:72: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-chat.py:8:120: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-chat.py:8:157: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-chat.py:9:43: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-chat.py:9:91: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-chat.py:19:3: F821 Undefined name `root`
+apps/host/audit-fixes/apply-chat.py:19:33: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-chat.py:19:49: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-chat.py:23:1: F821 Undefined name `edit`
+apps/host/audit-fixes/apply-chat.py:24:1: F821 Undefined name `edit`
+apps/host/audit-fixes/apply-chat.py:25:1: F821 Undefined name `edit`
+apps/host/audit-fixes/apply-chat.py:26:3: F821 Undefined name `root`
+apps/host/audit-fixes/apply-chat.py:26:45: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-chat.py:26:61: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-chat.py:26:156: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-chat.py:26:332: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-chat.py:26:393: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-chat.py:26:609: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-chat.py:26:733: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-chat.py:26:885: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-chat.py:27:1: F821 Undefined name `edit`
+apps/host/audit-fixes/apply-chat.py:28:3: F821 Undefined name `root`
+apps/host/audit-fixes/apply-chat.py:28:37: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-chat.py:28:53: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-chat.py:28:114: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-chat.py:28:263: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-chat.py:29:3: F821 Undefined name `root`
+apps/host/audit-fixes/apply-chat.py:29:30: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-chat.py:29:46: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-chat.py:29:130: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-chat.py:29:238: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-chat.py:29:382: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-chat.py:29:422: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-chat.py:29:464: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-chat.py:29:571: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-chat.py:29:671: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-chat.py:29:762: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-chat.py:29:858: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-chat.py:29:1103: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-chat.py:29:1233: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-chat.py:29:1398: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-chat.py:29:1712: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-chat.py:29:1803: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-chat.py:31:3: F821 Undefined name `root`
+apps/host/audit-fixes/apply-chat.py:31:40: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-chat.py:31:56: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-chat.py:31:98: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-chat.py:31:191: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-chat.py:31:277: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-chat.py:31:422: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-chat.py:31:730: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-chat.py:32:1: F821 Undefined name `append`
+apps/host/audit-fixes/apply-engine.py:2:3: F821 Undefined name `root`
+apps/host/audit-fixes/apply-engine.py:2:32: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-engine.py:2:48: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-engine.py:4:70: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-engine.py:4:190: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-engine.py:4:261: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-engine.py:5:34: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-engine.py:5:66: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-engine.py:9:43: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-engine.py:9:87: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-engine.py:12:57: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-engine.py:15:46: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-engine.py:29:56: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-engine.py:29:90: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-engine.py:31:35: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-engine.py:31:87: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-engine.py:34:201: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-engine.py:34:310: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-engine.py:34:435: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-engine.py:34:536: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-engine.py:35:2: F821 Undefined name `root`
+apps/host/audit-fixes/apply-engine.py:45:1: F821 Undefined name `append`
+apps/host/audit-fixes/apply-finishing.py:3:1: F821 Undefined name `edit`
+apps/host/audit-fixes/apply-finishing.py:4:3: F821 Undefined name `root`
+apps/host/audit-fixes/apply-finishing.py:4:45: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:4:261: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:5:3: F821 Undefined name `root`
+apps/host/audit-fixes/apply-finishing.py:5:30: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:5:162: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:5:220: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:5:278: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:5:313: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:5:410: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:5:538: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:5:749: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:5:979: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:7:2: F821 Undefined name `root`
+apps/host/audit-fixes/apply-finishing.py:10:3: F821 Undefined name `root`
+apps/host/audit-fixes/apply-finishing.py:10:42: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:10:58: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:10:119: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:10:257: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:10:495: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:10:584: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:10:902: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:11:3: F821 Undefined name `root`
+apps/host/audit-fixes/apply-finishing.py:11:39: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:11:158: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:11:186: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:11:228: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:11:355: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:11:466: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:12:3: F821 Undefined name `root`
+apps/host/audit-fixes/apply-finishing.py:12:42: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:12:58: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:12:205: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:12:402: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:12:607: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:12:744: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:13:54: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:13:82: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:14:10: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:16:1: F821 Undefined name `append`
+apps/host/audit-fixes/apply-finishing.py:19:3: F821 Undefined name `root`
+apps/host/audit-fixes/apply-finishing.py:19:33: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:19:49: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:19:114: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:19:220: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:19:310: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:20:54: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:20:102: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:20:202: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:20:275: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:22:97: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:24:3: F821 Undefined name `root`
+apps/host/audit-fixes/apply-finishing.py:24:28: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:24:200: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:25:1: F821 Undefined name `edit`
+apps/host/audit-fixes/apply-finishing.py:27:3: F821 Undefined name `root`
+apps/host/audit-fixes/apply-finishing.py:27:27: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:27:43: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:27:89: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:27:149: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-finishing.py:28:1: F821 Undefined name `append`
+apps/host/audit-fixes/apply-model.py:2:3: F821 Undefined name `root`
+apps/host/audit-fixes/apply-model.py:2:28: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-model.py:2:44: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-model.py:2:83: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-model.py:2:124: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-model.py:2:198: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-model.py:2:200: F821 Undefined name `root`
+apps/host/audit-fixes/apply-model.py:2:362: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-model.py:16:11: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-model.py:16:132: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-model.py:16:205: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-model.py:16:318: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-model.py:18:3: F821 Undefined name `root`
+apps/host/audit-fixes/apply-model.py:18:27: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-model.py:18:43: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-model.py:27:8: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-model.py:27:148: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-model.py:28:11: F821 Undefined name `root`
+apps/host/audit-fixes/apply-model.py:29:62: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-model.py:30:1: F821 Undefined name `edit`
+apps/host/audit-fixes/apply-model.py:31:1: F821 Undefined name `edit`
+apps/host/audit-fixes/apply-model.py:32:2: F821 Undefined name `root`
+apps/host/audit-fixes/apply-model.py:49:2: F821 Undefined name `root`
+apps/host/audit-fixes/apply-model.py:57:2: F821 Undefined name `root`
+apps/host/audit-fixes/apply-model.py:89:1: F821 Undefined name `append`
+apps/host/audit-fixes/apply-screens.py:2:3: F821 Undefined name `root`
+apps/host/audit-fixes/apply-screens.py:2:31: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:2:47: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:2:155: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:2:266: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:3:46: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:3:116: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:4:110: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:5:39: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:5:73: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:8:10: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:8:44: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:8:75: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:8:140: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:8:266: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:9:109: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:9:248: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:10:33: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:10:68: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:11:10: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:11:147: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:12:43: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:12:84: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:12:109: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:14:3: F821 Undefined name `root`
+apps/host/audit-fixes/apply-screens.py:14:39: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:14:121: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:14:240: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:14:320: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:14:422: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:15:3: F821 Undefined name `root`
+apps/host/audit-fixes/apply-screens.py:15:31: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:15:105: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:15:184: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:15:241: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:15:431: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:15:641: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:15:767: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:15:967: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:15:1216: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:15:1347: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:15:1520: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:16:138: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:16:331: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:16:415: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:16:634: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:17:3: F821 Undefined name `root`
+apps/host/audit-fixes/apply-screens.py:17:32: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:17:118: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:17:285: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:17:341: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:19:3: F821 Undefined name `root`
+apps/host/audit-fixes/apply-screens.py:19:33: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:19:101: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:20:71: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:20:173: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:20:407: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:25:20: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:29:51: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:30:3: F821 Undefined name `root`
+apps/host/audit-fixes/apply-screens.py:30:45: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:31:57: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:31:279: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:33:3: F821 Undefined name `root`
+apps/host/audit-fixes/apply-screens.py:33:34: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:33:132: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:33:240: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:33:337: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:34:53: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:40:21: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:41:127: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-screens.py:42:1: F821 Undefined name `append`
+apps/host/audit-fixes/apply-shared.py:4:13: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-shared.py:4:29: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-shared.py:4:62: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-shared.py:6:13: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-shared.py:32:29: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-shared.py:32:45: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-shared.py:32:81: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-shared.py:32:116: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-shared.py:32:261: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-shared.py:32:421: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-shared.py:32:752: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-shared.py:32:920: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-shared.py:32:1155: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-shared.py:32:1552: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/apply-shared.py:32:1829: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/write-review.py:2:25: F401 [*] `collections.Counter` imported but unused
+apps/host/audit-fixes/write-review.py:3:1: E401 [*] Multiple imports on one line
+apps/host/audit-fixes/write-review.py:5:22: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/write-review.py:64:26: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/write-review.py:66:61: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/write-review.py:73:16: E701 Multiple statements on one line (colon)
+apps/host/audit-fixes/write-review.py:77:16: E701 Multiple statements on one line (colon)
+apps/host/audit-fixes/write-review.py:78:16: E701 Multiple statements on one line (colon)
+apps/host/audit-fixes/write-review.py:84:47: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/write-review.py:87:18: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/write-review.py:87:46: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/write-review.py:117:46: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/write-review.py:119:19: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/write-review.py:119:43: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/write-review.py:119:55: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/write-review.py:119:68: E702 Multiple statements on one line (semicolon)
+apps/host/audit-fixes/write-review.py:119:90: E702 Multiple statements on one line (semicolon)
+apps/host/scripts/assets/make-chat-media.py:4:1: E401 [*] Multiple imports on one line
+apps/host/scripts/assets/make-chat-media.py:12:40: E702 Multiple statements on one line (semicolon)
+apps/host/scripts/assets/make-chat-media.py:16:60: E702 Multiple statements on one line (semicolon)
+apps/host/scripts/assets/make-chat-media.py:24:53: E701 Multiple statements on one line (colon)
+apps/host/scripts/assets/make-chat-media.py:33:17: E701 Multiple statements on one line (colon)
+apps/host/scripts/assets/make-chat-media.py:35:17: E701 Multiple statements on one line (colon)
+bench/bench_vs_llama.py:20:1: E401 [*] Multiple imports on one line
+bench/bench_vs_llama.py:254:5: E731 Do not assign a `lambda` expression, use a `def`
+bench/results/2026-10-01-community-2x-rtx-pro-4500/bench.py:3:1: E401 [*] Multiple imports on one line
+bench/results/2026-10-01-community-2x-rtx-pro-4500/bench.py:5:32: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-01-community-2x-rtx-pro-4500/bench.py:29:18: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-01-community-2x-rtx-pro-4500/bench.py:31:17: E701 Multiple statements on one line (colon)
+bench/results/2026-10-01-community-2x-rtx-pro-4500/bench.py:31:52: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-01-community-2x-rtx-pro-4500/bench.py:39:13: E701 Multiple statements on one line (colon)
+bench/results/2026-10-01-community-2x-rtx-pro-4500/bench.py:40:39: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-01-community-2x-rtx-pro-4500/bench.py:42:59: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-01-community-2x-rtx-pro-4500/spec-sweep/sweep.py:4:1: E401 [*] Multiple imports on one line
+bench/results/2026-10-01-community-2x-rtx-pro-4500/spec-sweep/sweep.py:15:35: E701 Multiple statements on one line (colon)
+bench/results/2026-10-01-community-2x-rtx-pro-4500/spec-sweep/sweep.py:27:20: E701 Multiple statements on one line (colon)
+bench/results/2026-10-01-community-2x-rtx-pro-4500/spec-sweep/sweep.py:28:31: E701 Multiple statements on one line (colon)
+bench/results/2026-10-01-community-2x-rtx-pro-4500/spec-sweep/sweep.py:30:24: E701 Multiple statements on one line (colon)
+bench/results/2026-10-01-community-2x-rtx-pro-4500/spec-sweep/sweep.py:31:35: E701 Multiple statements on one line (colon)
+bench/results/2026-10-01-community-2x-rtx-pro-4500/spec-sweep/sweep.py:36:35: E701 Multiple statements on one line (colon)
+bench/results/2026-10-01-community-2x-rtx-pro-4500/spec-sweep/sweep.py:41:20: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-01-community-2x-rtx-pro-4500/spec-sweep/sweep.py:43:34: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-01-community-2x-rtx-pro-4500/spec-sweep/sweep.py:48:35: E701 Multiple statements on one line (colon)
+bench/results/2026-10-01-community-2x-rtx-pro-4500/spec-sweep/sweep.py:50:88: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-01-community-2x-rtx-pro-4500/spec-sweep/sweep.py:51:25: E701 Multiple statements on one line (colon)
+bench/results/2026-10-01-community-2x-rtx-pro-4500/spec-sweep/sweep.py:60:11: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-01-community-2x-rtx-pro-4500/spec-sweep/sweep.py:69:21: E701 Multiple statements on one line (colon)
+bench/results/2026-10-01-community-2x-rtx-pro-4500/spec-sweep/sweep.py:69:59: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-01-community-2x-titan-rtx/benchmark.py:2:1: E401 [*] Multiple imports on one line
+bench/results/2026-10-01-community-2x-titan-rtx/benchmark.py:25:27: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-01-community-2x-titan-rtx/benchmark.py:52:23: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-01-community-rtx-5090-5950x/run_bench.py:7:1: E401 [*] Multiple imports on one line
+bench/results/2026-10-01-community-rtx-5090-5950x/run_bench.py:48:9: E731 Do not assign a `lambda` expression, use a `def`
+bench/results/2026-10-01-ctx-ladder/aggregate.py:162:9: F541 [*] f-string without any placeholders
+bench/results/2026-10-01-ctx-ladder/run.py:25:44: F401 [*] `dataclasses.field` imported but unused
+bench/results/2026-10-01-ctx-ladder/run.py:27:26: F401 [*] `typing.Optional` imported but unused
+bench/results/2026-10-01-ctx-ladder/run.py:206:9: F841 Local variable `first_remote` is assigned to but never used
+bench/results/2026-10-01-ctx-ladder/run.py:211:35: E701 Multiple statements on one line (colon)
+bench/results/2026-10-01-ctx-ladder/run.py:279:11: F541 [*] f-string without any placeholders
+bench/results/2026-10-02-community-2x-rtx-pro-4500-engine-0.1.36/bench.py:3:1: E401 [*] Multiple imports on one line
+bench/results/2026-10-02-community-2x-rtx-pro-4500-engine-0.1.36/bench.py:5:32: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-02-community-2x-rtx-pro-4500-engine-0.1.36/bench.py:29:18: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-02-community-2x-rtx-pro-4500-engine-0.1.36/bench.py:31:17: E701 Multiple statements on one line (colon)
+bench/results/2026-10-02-community-2x-rtx-pro-4500-engine-0.1.36/bench.py:31:52: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-02-community-2x-rtx-pro-4500-engine-0.1.36/bench.py:39:13: E701 Multiple statements on one line (colon)
+bench/results/2026-10-02-community-2x-rtx-pro-4500-engine-0.1.36/bench.py:40:39: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-02-community-2x-rtx-pro-4500-engine-0.1.36/bench.py:42:59: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-02-community-2x5060ti/speed_bench.py:12:1: E401 [*] Multiple imports on one line
+bench/results/2026-10-02-community-2x5060ti/speed_bench.py:37:75: E741 Ambiguous variable name: `l`
+bench/results/2026-10-02-community-2x5060ti/speed_bench.py:45:29: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-02-community-2x5060ti/speed_bench.py:45:43: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-02-community-2x5060ti/speed_bench.py:45:62: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-02-community-2x5060ti/speed_bench.py:45:73: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-02-community-2x5060ti/speed_bench.py:45:89: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-02-community-2x5060ti/speed_bench.py:59:22: E701 Multiple statements on one line (colon)
+bench/results/2026-10-02-community-2x5060ti/speed_bench.py:60:36: E701 Multiple statements on one line (colon)
+bench/results/2026-10-02-community-2x5060ti/speed_bench.py:65:28: E741 Ambiguous variable name: `l`
+bench/results/2026-10-02-community-rtx-5090-iq3s/bench.py:57:19: E741 Ambiguous variable name: `l`
+bench/results/2026-10-02-community-rtx-5090-iq3s/conversation_cache_demo.py:68:22: E741 Ambiguous variable name: `l`
+bench/results/2026-10-02-community-rtx2080ti-11gb/common.py:133:26: E741 Ambiguous variable name: `l`
+bench/results/2026-10-02-community-rtx2080ti-11gb/monitor.py:24:56: E741 Ambiguous variable name: `l`
+bench/results/2026-10-03-community-r9700-windows/benchmark.py:28:8: F401 [*] `os` imported but unused
+bench/results/2026-10-03-community-rx7900xtx-rocm102-nightly/repeat-request.py:3:1: E401 [*] Multiple imports on one line
+bench/results/2026-10-03-community-rx7900xtx-rocm102-nightly/repeat-request.py:3:8: F401 [*] `json` imported but unused
+bench/results/2026-10-04-community-2x-arc-pro-b60/data/bench.py:1:1: E401 [*] Multiple imports on one line
+bench/results/2026-10-04-community-2x-arc-pro-b60/data/bench.py:7:19: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-04-community-2x-arc-pro-b60/data/bench.py:10:20: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-04-community-2x-arc-pro-b60/data/bench.py:10:21: F841 Local variable `u` is assigned to but never used
+bench/results/2026-10-04-community-2x-arc-pro-b60/data/bench.py:13:50: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-04-community-2x-arc-pro-b60/data/bench.py:17:20: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-04-community-2x-arc-pro-b60/data/bench.py:17:35: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-04-community-2x-arc-pro-b60/data/bench.py:18:26: E701 Multiple statements on one line (colon)
+bench/results/2026-10-04-community-2x-arc-pro-b60/data/bench.py:22:112: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-04-community-2x-arc-pro-b60/data/bench.py:25:161: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-04-community-2x-arc-pro-b60/data/bench.py:26:44: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-04-community-2x-arc-pro-b60/data/bench.py:28:151: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-04-community-2x-arc-pro-b60/data/bench.py:28:168: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-04-community-2x-arc-pro-b60/data/bench.py:33:24: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-04-community-2x-arc-pro-b60/data/bench.py:39:20: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-04-community-2x-arc-pro-b60/data/bench.py:40:147: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-04-community-2x-rtx3060/bench-0.1.39.py:81:62: E741 Ambiguous variable name: `l`
+bench/results/2026-10-04-community-2x-rtx3060/bench.py:81:62: E741 Ambiguous variable name: `l`
+bench/results/2026-10-04-community-4090-32gb-ram-512k/check.py:5:1: E401 [*] Multiple imports on one line
+bench/results/2026-10-04-community-4090-32gb-ram-512k/check.py:13:40: E741 Ambiguous variable name: `l`
+bench/results/2026-10-04-community-4090-32gb-ram-512k/check.py:16:52: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-04-community-4090-32gb-ram-512k/check.py:26:21: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-04-community-rtx-5090-9700x/long/bench_long.py:188:5: F841 Local variable `warm` is assigned to but never used
+bench/results/2026-10-04-community-rx7900xtx-hipblaslt-100500/ab-driver.py:93:9: E741 Ambiguous variable name: `l`
+bench/results/2026-10-04-community-rx7900xtx-hipblaslt-100500/ab-driver.py:210:13: F841 Local variable `need` is assigned to but never used
+bench/results/2026-10-05-community-2x-p40/scripts/bench.py:17:1: E401 [*] Multiple imports on one line
+bench/results/2026-10-05-community-2x-p40/scripts/bench.py:44:21: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-2x-p40/scripts/bench.py:64:49: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-2x-p40/scripts/bench.py:67:49: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-2x-p40/scripts/bench.py:97:21: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-2x-p40/scripts/bench.py:108:45: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-2x-p40/scripts/bench.py:110:45: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-2x-p40/scripts/bench.py:120:5: E731 Do not assign a `lambda` expression, use a `def`
+bench/results/2026-10-05-community-2x-p40/scripts/bench.py:162:28: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-2x-p40/scripts/bench.py:167:56: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-2x-p40/scripts/bench.py:169:98: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-2x-p40/scripts/bench.py:175:80: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-2x-p40/scripts/bench.py:178:33: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-2x-p40/scripts/bench.py:180:35: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-2x-p40/scripts/bench.py:182:40: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-2x-p40/scripts/bench.py:184:71: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-2x-p40/scripts/bench.py:186:50: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-2x-p40/scripts/bench.py:252:25: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-2x-p40/scripts/bench.py:314:21: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-2x-p40/scripts/bench.py:333:42: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-2x-p40/scripts/bench.py:335:46: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-2x-p40/scripts/bench.py:335:84: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-2x-p40/scripts/bench.py:337:58: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-2x-p40/scripts/bench.py:343:61: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-2x-p40/scripts/bench.py:345:35: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-2x-p40/scripts/bench.py:347:23: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-2x-p40/scripts/bench.py:351:55: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-2x-p40/scripts/bench.py:367:24: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-2x-p40/scripts/bench.py:405:27: E701 Multiple statements on one line (colon)
+bench/results/2026-10-05-community-2x-p40/scripts/bench.py:406:22: E701 Multiple statements on one line (colon)
+bench/results/2026-10-05-community-2x-p40/scripts/bench.py:407:23: E701 Multiple statements on one line (colon)
+bench/results/2026-10-05-community-2x-p40/scripts/bench.py:408:26: E701 Multiple statements on one line (colon)
+bench/results/2026-10-05-community-2x-p40/scripts/bench.py:409:25: E701 Multiple statements on one line (colon)
+bench/results/2026-10-05-community-2x-p40/scripts/bench.py:410:23: E701 Multiple statements on one line (colon)
+bench/results/2026-10-05-community-2x-p40/scripts/bench.py:414:57: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-2x-p40/scripts/bench.py:428:35: E701 Multiple statements on one line (colon)
+bench/results/2026-10-05-community-2x-p40/scripts/bench.py:431:21: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-2x-p40/scripts/bench.py:437:62: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-2x-p40/scripts/bench.py:438:44: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-2x-p40/scripts/bench.py:441:51: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-2x-p40/scripts/bench.py:442:54: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-2x-p40/scripts/bench.py:442:100: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-2x-p40/scripts/bench.py:443:57: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-2x-p40/scripts/bench.py:444:69: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-2x-p40/scripts/bench.py:451:42: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-2x-p40/scripts/bench.py:454:33: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-2x-p40/scripts/bench.py:469:49: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-2x-p40/scripts/summarize.py:7:1: E401 [*] Multiple imports on one line
+bench/results/2026-10-05-community-2x-p40/scripts/summarize.py:16:41: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-2x-p40/scripts/summarize.py:16:75: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-2x-p40/scripts/summarize.py:56:22: E701 Multiple statements on one line (colon)
+bench/results/2026-10-05-community-2x-p40/scripts/summarize.py:56:39: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-2x-p40/scripts/summarize.py:57:51: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-2x-p40/scripts/summarize.py:65:53: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-2x-p40/scripts/summarize.py:82:21: E701 Multiple statements on one line (colon)
+bench/results/2026-10-05-community-2x-p40/scripts/summarize.py:92:69: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-2x-p40/scripts/summarize.py:96:27: E701 Multiple statements on one line (colon)
+bench/results/2026-10-05-community-2x-p40/scripts/summarize.py:105:57: E701 Multiple statements on one line (colon)
+bench/results/2026-10-05-community-2x-rx-6900xt/monitor.py:3:1: E401 [*] Multiple imports on one line
+bench/results/2026-10-05-community-2x-rx-6900xt/monitor.py:8:8: E701 Multiple statements on one line (colon)
+bench/results/2026-10-05-community-2x-rx-6900xt/monitor.py:9:21: E701 Multiple statements on one line (colon)
+bench/results/2026-10-05-community-2x-rx-6900xt/monitor.py:25:93: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-arc-b65/benchmark.py:207:43: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-arc-b65/benchmark.py:207:62: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-arc-b65/benchy-v1/benchmark.py:3:1: E401 [*] Multiple imports on one line
+bench/results/2026-10-05-community-arc-b65/benchy-v1/benchmark.py:3:27: F401 [*] `importlib.util` imported but unused
+bench/results/2026-10-05-community-arc-b65/benchy-v1/benchmark.py:18:14: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-arc-b65/benchy-v1/benchmark.py:18:24: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-arc-b65/benchy-v1/benchmark.py:26:46: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-arc-b65/benchy-v1/benchmark.py:33:27: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-arc-b65/benchy-v1/benchmark.py:33:52: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-arc-b65/benchy-v1/benchmark.py:34:82: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-arc-b65/benchy-v1/benchmark.py:42:18: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-arc-b65/benchy-v1/benchmark.py:42:29: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-arc-b65/benchy-v1/benchmark.py:42:45: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-arc-b65/benchy-v1/benchmark.py:52:36: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-arc-b65/benchy-v1/benchmark.py:52:51: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-arc-b65/benchy-v1/benchmark.py:53:22: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-arc-b65/benchy-v1/benchmark.py:53:35: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-arc-b65/benchy-v1/benchmark.py:55:29: E701 Multiple statements on one line (colon)
+bench/results/2026-10-05-community-arc-b65/benchy-v1/benchmark.py:55:64: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-arc-b65/benchy-v1/benchmark.py:56:41: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-arc-b65/benchy-v1/benchmark.py:56:53: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-arc-b65/benchy-v1/benchmark.py:60:20: E701 Multiple statements on one line (colon)
+bench/results/2026-10-05-community-arc-b65/benchy-v1/benchmark.py:61:29: E701 Multiple statements on one line (colon)
+bench/results/2026-10-05-community-arc-b65/benchy-v1/benchmark.py:61:45: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-arc-b65/benchy-v1/benchmark.py:80:17: E701 Multiple statements on one line (colon)
+bench/results/2026-10-05-community-arc-b65/benchy-v1/benchmark.py:90:25: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-arc-b65/benchy-v1/benchmark.py:98:39: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-arc-b65/benchy-v1/benchmark.py:103:44: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-arc-b65/benchy-v1/benchmark.py:107:26: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-arc-b65/benchy-v1/benchmark.py:107:49: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-arc-b65/benchy-v1/benchmark.py:107:73: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-arc-b65/benchy-v1/benchmark.py:107:89: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-arc-b65/benchy-v1/benchmark.py:108:87: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-arc-b65/benchy-v1/benchmark.py:109:27: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-arc-b65/benchy-v1/benchmark.py:110:30: E701 Multiple statements on one line (colon)
+bench/results/2026-10-05-community-arc-b65/benchy-v1/benchmark.py:110:44: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-arc-b65/benchy-v1/benchmark.py:120:30: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-arc-b65/benchy-v1/benchmark.py:120:53: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-arc-b65/benchy-v1/benchmark.py:120:77: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-arc-b65/benchy-v1/benchmark.py:120:93: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-arc-b65/benchy-v1/benchmark.py:123:31: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-arc-b65/benchy-v1/benchmark.py:124:34: E701 Multiple statements on one line (colon)
+bench/results/2026-10-05-community-arc-b65/benchy-v1/benchmark.py:124:49: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-arc-b65/benchy-v1/benchmark.py:129:15: E701 Multiple statements on one line (colon)
+bench/results/2026-10-05-community-arc-b65/benchy-v1/benchmark.py:131:24: E701 Multiple statements on one line (colon)
+bench/results/2026-10-05-community-arc-b65/build-stride-check.py:1:1: E401 [*] Multiple imports on one line
+bench/results/2026-10-05-community-arc-b65/build-stride-check.py:3:28: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-arc-b65/build-stride-check.py:3:87: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-arc-b65/build-stride-check.py:3:145: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-arc-b65/build-stride-check.py:3:201: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-arc-b65/build-stride-check.py:4:42: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-arc-b65/build-stride-check.py:4:66: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-arc-b65/build-stride-check.py:7:26: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-arc-b65/build-stride-check.py:9:72: E701 Multiple statements on one line (colon)
+bench/results/2026-10-05-community-arc-b65/build-stride-check.py:11:1: E741 Ambiguous variable name: `l`
+bench/results/2026-10-05-community-arc-b65/build-stride-check.py:11:68: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-arc-b65/build-stride-check.py:11:118: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-05-community-arc-b65/build-stride-check.py:12:1: E741 Ambiguous variable name: `l`
+bench/results/2026-10-05-community-arc-b65/prepare-mtp.py:13:1: E402 Module level import not at top of file
+bench/results/2026-10-05-community-arc-b65/summarize.py:5:8: F401 [*] `hashlib` imported but unused
+bench/results/2026-10-06-community-2x-rtx-pro-4500-engine-0.1.40.1/bench.py:3:1: E401 [*] Multiple imports on one line
+bench/results/2026-10-06-community-2x-rtx-pro-4500-engine-0.1.40.1/bench.py:5:32: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-06-community-2x-rtx-pro-4500-engine-0.1.40.1/bench.py:29:18: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-06-community-2x-rtx-pro-4500-engine-0.1.40.1/bench.py:31:17: E701 Multiple statements on one line (colon)
+bench/results/2026-10-06-community-2x-rtx-pro-4500-engine-0.1.40.1/bench.py:31:52: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-06-community-2x-rtx-pro-4500-engine-0.1.40.1/bench.py:39:13: E701 Multiple statements on one line (colon)
+bench/results/2026-10-06-community-2x-rtx-pro-4500-engine-0.1.40.1/bench.py:40:39: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-06-community-2x-rtx-pro-4500-engine-0.1.40.1/bench.py:42:59: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-06-community-2x-rtx-pro-4500-engine-0.1.40.1/parlast.py:3:1: E401 [*] Multiple imports on one line
+bench/results/2026-10-06-community-2x-rtx-pro-4500-engine-0.1.40.1/parlast.py:3:61: F401 [*] `statistics` imported but unused
+bench/results/2026-10-06-community-2x-rtx-pro-4500-engine-0.1.40.1/parlast.py:4:32: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-06-community-2x-rtx-pro-4500-engine-0.1.40.1/parlast.py:5:26: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-06-community-2x-rtx-pro-4500-engine-0.1.40.1/parlast.py:5:51: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-06-community-2x-rtx-pro-4500-engine-0.1.40.1/parlast.py:14:24: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-06-community-2x-rtx-pro-4500-engine-0.1.40.1/parlast.py:21:21: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-06-community-2x-rtx-pro-4500-engine-0.1.40.1/parlast.py:21:35: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-06-community-2x-rtx-pro-4500-engine-0.1.40.1/parlast.py:21:47: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-06-community-2x-rtx-pro-4500-engine-0.1.40.1/parlast.py:21:61: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-06-community-2x-rtx-pro-4500-engine-0.1.40.1/parlast.py:26:75: E701 Multiple statements on one line (colon)
+bench/results/2026-10-06-community-2x-rtx-pro-4500-engine-0.1.40.1/parlast.py:28:34: E701 Multiple statements on one line (colon)
+bench/results/2026-10-06-community-2x-rtx-pro-4500-engine-0.1.40.1/parlast.py:31:32: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-06-community-2x-rtx-pro-4500-engine-0.1.40.1/parlast.py:32:37: E701 Multiple statements on one line (colon)
+bench/results/2026-10-06-community-2x-rtx-pro-4500-engine-0.1.40.1/parlast.py:34:36: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-06-community-2x-rtx-pro-4500-engine-0.1.40.1/parlast.py:42:25: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-06-community-2x-rtx-pro-4500-engine-0.1.40.1/parlast.py:43:25: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-06-community-2x-rtx-pro-4500-engine-0.1.40.1/parlast.py:43:50: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-06-community-2x-rtx-pro-4500-engine-0.1.40.1/parlast.py:43:74: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-06-community-2x-rtx-pro-4500-engine-0.1.40.1/parlast.py:46:24: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-06-community-4x-tesla-p100/strata_bench.py:7:1: E401 [*] Multiple imports on one line
+bench/results/2026-10-06-community-4x-tesla-p100/strata_bench.py:51:26: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-06-community-4x-tesla-p100/strata_bench.py:51:47: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-06-community-4x-tesla-p100/strata_bench.py:51:58: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-06-community-4x-tesla-p100/strata_bench.py:51:72: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-06-community-4x-tesla-p100/strata_bench.py:76:62: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-06-community-4x-tesla-p100/strata_bench.py:77:55: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-06-community-4x-tesla-p100/strata_bench.py:86:48: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-06-community-4x-tesla-p100/strata_bench.py:86:59: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-06-community-rtx-5090-laptop/monitor.py:2:1: E401 [*] Multiple imports on one line
+bench/results/2026-10-06-community-rtx4090-opt-ins/conc_bench.py:28:8: F401 [*] `sys` imported but unused
+bench/results/2026-10-06-community-rtxpro-v0140/replay.py:27:1: E402 Module level import not at top of file
+bench/results/2026-10-06-community-rtxpro-v0140/replay.py:28:1: E402 Module level import not at top of file
+bench/results/2026-10-06-community-rtxpro-v0140/replay.py:29:1: E402 Module level import not at top of file
+bench/results/2026-10-06-community-rx-6800m/strata-bench.py:25:8: F401 [*] `os` imported but unused
+bench/results/2026-10-07-community-arc-b65-v01402/benchmark.py:129:65: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-07-community-arc-b65-v01402/benchmark.py:211:43: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-07-community-arc-b65-v01402/benchmark.py:211:62: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-07-community-arc-b65-v01402/prepare-mtp.py:13:1: E402 Module level import not at top of file
+bench/results/2026-10-07-community-arc-b65-v01402/public-fixtures.py:3:1: E401 [*] Multiple imports on one line
+bench/results/2026-10-07-community-arc-b65-v01402/public-fixtures.py:16:5: F841 Local variable `runid` is assigned to but never used
+bench/results/2026-10-07-community-arc-b65-v01402/public-fixtures.py:25:51: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-07-community-arc-b65-v01402/public-fixtures.py:27:46: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-07-community-arc-b65-v01402/public-fixtures.py:41:5: F841 Local variable `bench7000` is assigned to but never used
+bench/results/2026-10-07-community-arc-b65-v01402/public-fixtures.py:42:5: F841 Local variable `our7000` is assigned to but never used
+bench/results/2026-10-07-community-arc-b65-v01402/public-fixtures.py:43:5: F841 Local variable `our512` is assigned to but never used
+bench/results/2026-10-07-community-arc-b65-v01402/public-fixtures.py:44:5: F841 Local variable `warm` is assigned to but never used
+bench/results/2026-10-07-community-arc-b65-v01402/public-fixtures.py:46:27: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-07-community-arc-b65-v01402/public-fixtures.py:46:52: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-07-community-arc-b65-v01402/public-fixtures.py:47:82: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-07-community-arc-b65-v01402/public-fixtures.py:55:18: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-07-community-arc-b65-v01402/public-fixtures.py:55:29: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-07-community-arc-b65-v01402/public-fixtures.py:55:45: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-07-community-arc-b65-v01402/public-fixtures.py:65:36: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-07-community-arc-b65-v01402/public-fixtures.py:65:51: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-07-community-arc-b65-v01402/public-fixtures.py:66:22: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-07-community-arc-b65-v01402/public-fixtures.py:66:35: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-07-community-arc-b65-v01402/public-fixtures.py:68:29: E701 Multiple statements on one line (colon)
+bench/results/2026-10-07-community-arc-b65-v01402/public-fixtures.py:68:64: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-07-community-arc-b65-v01402/public-fixtures.py:69:41: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-07-community-arc-b65-v01402/public-fixtures.py:69:53: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-07-community-arc-b65-v01402/public-fixtures.py:73:20: E701 Multiple statements on one line (colon)
+bench/results/2026-10-07-community-arc-b65-v01402/public-fixtures.py:74:29: E701 Multiple statements on one line (colon)
+bench/results/2026-10-07-community-arc-b65-v01402/public-fixtures.py:74:45: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-07-community-arc-b65-v01402/public-fixtures.py:93:17: E701 Multiple statements on one line (colon)
+bench/results/2026-10-07-community-arc-b65-v01402/public-fixtures.py:99:25: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-07-community-arc-b65-v01402/public-fixtures.py:107:39: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-07-community-arc-b65-v01402/public-fixtures.py:112:44: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-07-community-arc-b65-v01402/public-fixtures.py:116:26: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-07-community-arc-b65-v01402/public-fixtures.py:116:49: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-07-community-arc-b65-v01402/public-fixtures.py:116:73: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-07-community-arc-b65-v01402/public-fixtures.py:116:89: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-07-community-arc-b65-v01402/public-fixtures.py:117:87: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-07-community-arc-b65-v01402/public-fixtures.py:118:27: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-07-community-arc-b65-v01402/public-fixtures.py:119:30: E701 Multiple statements on one line (colon)
+bench/results/2026-10-07-community-arc-b65-v01402/public-fixtures.py:119:44: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-07-community-arc-b65-v01402/public-fixtures.py:129:30: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-07-community-arc-b65-v01402/public-fixtures.py:129:53: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-07-community-arc-b65-v01402/public-fixtures.py:129:77: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-07-community-arc-b65-v01402/public-fixtures.py:129:93: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-07-community-arc-b65-v01402/public-fixtures.py:132:31: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-07-community-arc-b65-v01402/public-fixtures.py:133:34: E701 Multiple statements on one line (colon)
+bench/results/2026-10-07-community-arc-b65-v01402/public-fixtures.py:133:49: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-07-community-arc-b65-v01402/public-fixtures.py:138:15: E701 Multiple statements on one line (colon)
+bench/results/2026-10-07-community-arc-b65-v01402/public-fixtures.py:140:24: E701 Multiple statements on one line (colon)
+bench/results/2026-10-07-community-rtx5090-pro4000-helper/bench_ladder.py:1:1: E401 [*] Multiple imports on one line
+bench/results/2026-10-07-community-rtx5090-pro4000-helper/bench_ladder.py:1:30: F401 [*] `time` imported but unused
+bench/results/2026-10-07-community-rtx5090-pro4000-helper/bench_ladder.py:1:52: F401 [*] `sys` imported but unused
+bench/results/2026-10-07-community-v100-p100-helper/bench_report.py:9:1: E401 [*] Multiple imports on one line
+bench/results/2026-10-07-community-v100-p100-helper/bench_report.py:9:14: F401 [*] `sys` imported but unused
+bench/results/2026-10-07-community-xtx-6800xt-1m-helper/quality.py:9:1: E401 [*] Multiple imports on one line
+bench/results/2026-10-07-community-xtx-6800xt-1m-helper/quality.py:32:22: E701 Multiple statements on one line (colon)
+bench/results/2026-10-07-community-xtx-6800xt-1m-helper/quality.py:51:28: E701 Multiple statements on one line (colon)
+bench/results/2026-10-07-community-xtx-6800xt-1m-helper/quality.py:62:49: E741 Ambiguous variable name: `l`
+bench/results/2026-10-07-community-xtx-6800xt-1m-helper/quality.py:63:49: E741 Ambiguous variable name: `l`
+bench/results/2026-10-07-community-xtx-6800xt-1m-helper/quality.py:66:19: E701 Multiple statements on one line (colon)
+bench/results/2026-10-07-community-xtx-6800xt-1m-helper/quality.py:67:62: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-07-community-xtx-6800xt-1m-helper/quality.py:74:59: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-07-community-xtx-6800xt-1m-helper/quality.py:81:36: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-07-community-xtx-6800xt-1m-helper/quality.py:81:74: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-07-community-xtx-6800xt-1m-helper/quality.py:82:47: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-07-community-xtx-6800xt-1m-helper/quality.py:83:47: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-07-community-xtx-6800xt-1m-helper/quality.py:90:24: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-07-community-xtx-6800xt-1m-helper/quality.py:91:38: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-07-community-xtx-6800xt-1m-helper/quality.py:96:38: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-07-community-xtx-6800xt-1m-helper/quality.py:99:31: E741 Ambiguous variable name: `l`
+bench/results/2026-10-08-community-2x-rtx3080-20gb-ud-q4-k-xl-512k-pool/ab/ab.py:11:1: E401 [*] Multiple imports on one line
+bench/results/2026-10-08-community-2x-rtx3080-20gb-ud-q4-k-xl-512k-pool/ab/ab.py:37:21: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-08-community-2x-rtx3080-20gb-ud-q4-k-xl-512k-pool/ab/ab.py:37:42: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-08-community-2x-rtx3080-20gb-ud-q4-k-xl-512k-pool/ab/ab.py:40:13: E741 Ambiguous variable name: `l`
+bench/results/2026-10-08-community-2x-rtx3080-20gb-ud-q4-k-xl-512k-pool/ab/ab.py:48:38: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-08-community-2x-rtx3080-20gb-ud-q4-k-xl-512k-pool/ab/ab.py:48:60: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-08-community-2x-rtx3080-20gb-ud-q4-k-xl-512k-pool/ab/ab.py:64:20: E701 Multiple statements on one line (colon)
+bench/results/2026-10-08-community-2x-rtx3080-20gb-ud-q4-k-xl-512k-pool/ab/ab.py:65:20: E701 Multiple statements on one line (colon)
+bench/results/2026-10-08-community-2x-rtx3080-20gb-ud-q4-k-xl-512k-pool/ab/ab.py:71:126: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-08-community-2x-rtx3080-20gb-ud-q4-k-xl-512k-pool/ab/ab.py:88:26: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-08-community-2x-titan-rtx-0.1.40.3/benchmark.py:2:1: E401 [*] Multiple imports on one line
+bench/results/2026-10-08-community-2x-titan-rtx-0.1.40.3/benchmark.py:25:27: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-08-community-2x-titan-rtx-0.1.40.3/benchmark.py:52:23: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-08-community-r9700-linux/harness/bench_engine.py:17:1: E402 Module level import not at top of file
+bench/results/2026-10-08-community-r9700-linux/harness/bench_engine.py:18:1: E402 Module level import not at top of file
+bench/results/2026-10-08-community-r9700-linux/harness/bench_engine.py:19:1: E402 Module level import not at top of file
+bench/results/2026-10-08-community-r9700-linux/harness/run_pairs.py:109:29: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-08-community-r9700-linux/harness/run_pairs.py:123:47: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-08-community-rtx-5090-laptop-engine-0.1.40.3/monitor.py:2:1: E401 [*] Multiple imports on one line
+bench/results/2026-10-09-community-2x-rx-6900xt-0.1.41/table.py:1:1: E401 [*] Multiple imports on one line
+bench/results/2026-10-09-community-2x-rx-6900xt-0.1.41/table.py:1:16: F401 [*] `sys` imported but unused
+bench/results/2026-10-09-community-2x-rx-6900xt-0.1.41/table.py:6:47: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-2x-rx-6900xt-0.1.41/table.py:9:36: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-2x-rx-6900xt-0.1.41/table.py:11:13: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/aggregate.py:21:22: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/aggregate.py:28:53: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/aggregate.py:36:25: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/aggregate.py:49:23: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/aggregate.py:49:45: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/aggregate.py:52:45: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/aggregate.py:56:26: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/aggregate.py:59:36: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/aggregate.py:60:26: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/aggregate.py:68:22: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/aggregate.py:77:46: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/aggregate.py:87:36: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/aggregate.py:89:26: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/aggregate.py:93:65: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/aggregate.py:95:54: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/aggregate.py:100:80: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/aggregate.py:100:96: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/aggregate.py:104:24: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/measure.py:7:8: F401 [*] `hashlib` imported but unused
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/measure.py:21:42: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/measure.py:23:18: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/measure.py:29:12: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/measure.py:29:28: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/measure.py:29:44: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/measure.py:29:54: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/measure.py:35:68: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/measure.py:36:47: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/measure.py:40:17: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/measure.py:41:8: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/measure.py:42:30: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/measure.py:43:8: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/measure.py:45:40: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/measure.py:49:23: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/measure.py:50:18: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/measure.py:50:37: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/measure.py:58:48: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/measure.py:59:37: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/measure.py:60:66: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/measure.py:65:65: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/measure.py:69:18: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/measure.py:70:12: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/measure.py:71:18: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/measure.py:73:37: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/measure.py:73:79: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/measure.py:77:18: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/measure.py:80:25: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/measure.py:87:37: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/measure.py:91:84: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/measure.py:91:106: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/measure.py:92:36: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/measure.py:97:52: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/measure.py:100:12: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/measure.py:101:41: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/measure.py:101:55: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/measure.py:105:16: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/measure.py:107:25: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/measure.py:118:34: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/measure.py:120:42: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/measure.py:120:52: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/measure.py:122:54: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/measure.py:134:53: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/measure.py:141:18: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/measure.py:147:62: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/measure.py:151:21: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/measure.py:151:44: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/needle.py:10:44: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/needle.py:12:51: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/needle.py:28:12: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/needle.py:31:24: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/parallel.py:17:1: E402 Module level import not at top of file
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/parallel.py:18:1: E402 Module level import not at top of file
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/parallel.py:28:25: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/parallel.py:30:39: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/parallel.py:43:43: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/parallel.py:46:65: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/parallel.py:47:17: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/parallel.py:48:48: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/parallel.py:54:18: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/parallel.py:54:33: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/parallel.py:54:48: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/parallel.py:59:53: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/parallel.py:61:39: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/parallel.py:62:43: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/parallel.py:62:64: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/parallel.py:62:96: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/parallel.py:74:68: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/parallel.py:75:73: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-gfx1151-ud-iq4xs-0.1.41/scripts/parallel.py:80:24: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-p4-prefill-roofline/analyze_roofline.py:15:28: E741 Ambiguous variable name: `l`
+bench/results/2026-10-09-community-p4-prefill-roofline/analyze_roofline.py:16:27: E741 Ambiguous variable name: `l`
+bench/results/2026-10-09-community-p4-prefill-roofline/analyze_roofline.py:22:23: E741 Ambiguous variable name: `l`
+bench/results/2026-10-09-community-p4-prefill-roofline/analyze_roofline.py:55:34: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-p4-prefill-roofline/analyze_roofline.py:96:15: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-p4-prefill-roofline/analyze_roofline.py:104:1: E741 Ambiguous variable name: `I`
+bench/results/2026-10-09-community-p4-prefill-roofline/analyze_roofline.py:117:19: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-p4-prefill-roofline/analyze_roofline.py:117:39: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-p4-prefill-roofline/p4_prefill_runner.py:1:1: E401 [*] Multiple imports on one line
+bench/results/2026-10-09-community-p4-prefill-roofline/p4_prefill_runner.py:1:16: F401 [*] `re` imported but unused
+bench/results/2026-10-09-community-p4-prefill-roofline/p4_prefill_runner.py:7:1: E402 Module level import not at top of file
+bench/results/2026-10-09-community-p4-prefill-roofline/p4_prefill_runner.py:8:1: E402 Module level import not at top of file
+bench/results/2026-10-09-community-p4-prefill-roofline/p4_prefill_runner.py:9:1: E402 Module level import not at top of file
+bench/results/2026-10-09-community-p4-prefill-roofline/p4_prefill_runner.py:12:21: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-p4-prefill-roofline/p4_prefill_runner.py:12:61: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-p4-prefill-roofline/p4_prefill_runner.py:19:14: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-p4-prefill-roofline/p4_prefill_runner.py:19:30: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-p4-prefill-roofline/p4_prefill_runner.py:20:31: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-p4-prefill-roofline/p4_prefill_runner.py:21:94: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-p4-prefill-roofline/p4_prefill_runner.py:22:29: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-p4-prefill-roofline/p4_prefill_runner.py:29:22: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-p4-prefill-roofline/p4_prefill_runner.py:42:14: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-p4-prefill-roofline/p4_prefill_runner.py:42:77: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-p4-prefill-roofline/p4_prefill_runner.py:42:111: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-p4-prefill-roofline/p4_prefill_runner.py:44:34: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-p4-prefill-roofline/p4_prefill_runner.py:44:73: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-p4-prefill-roofline/p4_prefill_runner.py:44:96: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-p4-prefill-roofline/p4_prefill_runner.py:45:46: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-p4-prefill-roofline/p4_prefill_runner.py:48:25: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-p4-prefill-roofline/p4_prefill_runner.py:49:10: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-p4-prefill-roofline/p4_prefill_runner.py:51:29: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-p4-prefill-roofline/p4_prefill_runner.py:51:42: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-p4-prefill-roofline/p4_prefill_runner.py:55:40: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-community-p4-prefill-roofline/p4_prefill_runner.py:57:11: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-community-rtx-3060-0141/scripts/strata_bench_iq3_extra_recall.py:2:8: F401 [*] `json` imported but unused
+bench/results/2026-10-09-community-rtx-3060-0141/scripts/strata_bench_iq3_extra_recall.py:3:21: F401 [*] `pathlib.Path` imported but unused
+bench/results/2026-10-09-community-rtx-3060-0141/scripts/strata_bench_run.py:380:22: F541 [*] f-string without any placeholders
+bench/results/2026-10-09-community-rtx-3060-0141/scripts/strata_bench_soak_retry.py:3:8: F401 [*] `json` imported but unused
+bench/results/2026-10-09-community-rtx-3060-0141/scripts/strata_eval_subset.py:43:37: F541 [*] f-string without any placeholders
+bench/results/2026-10-09-community-rtx-5080-4060ti-0.1.41/make_prompts.py:51:1: E731 Do not assign a `lambda` expression, use a `def`
+bench/results/2026-10-09-rope-yarn-long-context/plot.py:12:13: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-rope-yarn-long-context/plot.py:12:27: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-rope-yarn-long-context/plot.py:12:43: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-rope-yarn-long-context/plot.py:22:36: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-rope-yarn-long-context/plot.py:23:25: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-rope-yarn-long-context/plot.py:25:33: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-rope-yarn-long-context/plot.py:25:67: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-rope-yarn-long-context/plot.py:25:87: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-rope-yarn-long-context/plot.py:33:21: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-rope-yarn-long-context/plot.py:35:34: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-rope-yarn-long-context/probe.py:20:1: E402 Module level import not at top of file
+bench/results/2026-10-09-rope-yarn-long-context/probe.py:21:1: E402 Module level import not at top of file
+bench/results/2026-10-09-rope-yarn-long-context/probe.py:22:1: E402 Module level import not at top of file
+bench/results/2026-10-09-rope-yarn-long-context/probe.py:34:31: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-rope-yarn-long-context/probe.py:36:41: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-rope-yarn-long-context/probe.py:37:52: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-rope-yarn-long-context/probe.py:38:32: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-rope-yarn-long-context/probe.py:49:38: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-rope-yarn-long-context/probe.py:50:13: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-rope-yarn-long-context/probe.py:55:12: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-rope-yarn-long-context/probe.py:55:28: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-rope-yarn-long-context/probe.py:59:29: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-rope-yarn-long-context/probe.py:60:13: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-rope-yarn-long-context/probe.py:60:33: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-rope-yarn-long-context/probe.py:63:22: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-rope-yarn-long-context/probe.py:64:23: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-rope-yarn-long-context/probe.py:65:90: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-rope-yarn-long-context/probe.py:69:16: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-rope-yarn-long-context/probe.py:69:27: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-rope-yarn-long-context/probe.py:77:60: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-rope-yarn-long-context/probe.py:79:46: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-rope-yarn-long-context/probe.py:80:36: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-rope-yarn-long-context/probe.py:81:35: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-rope-yarn-long-context/probe.py:82:56: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-rope-yarn-long-context/probe.py:87:19: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-rope-yarn-long-context/probe.py:87:26: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-rope-yarn-long-context/probe.py:90:33: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-rope-yarn-long-context/probe.py:100:18: E701 Multiple statements on one line (colon)
+bench/results/2026-10-09-rope-yarn-long-context/probe.py:101:19: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-rope-yarn-long-context/probe.py:108:30: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-09-rope-yarn-long-context/probe.py:114:24: E701 Multiple statements on one line (colon)
+bench/results/2026-10-10-community-rx-9070/benchmark.py:28:8: F401 [*] `os` imported but unused
+bench/results/2026-10-11-community-rtx3090-5600x-arena-async/strata_ab2.py:210:33: E741 Ambiguous variable name: `l`
+bench/results/2026-10-11-community-rtx3090-5600x-arena-async/strata_ab2.py:219:13: E741 Ambiguous variable name: `l`
+bench/results/2026-10-11-community-rtx3090-5600x-arena-async/strata_ab2.py:245:27: E741 Ambiguous variable name: `l`
+bench/results/2026-10-11-community-rtx3090-5600x-arena-async/strata_ab2.py:313:31: E741 Ambiguous variable name: `l`
+bench/results/2026-10-11-community-rtx3090-5600x-arena-pin-by-need/strata_ab2.py:210:33: E741 Ambiguous variable name: `l`
+bench/results/2026-10-11-community-rtx3090-5600x-arena-pin-by-need/strata_ab2.py:219:13: E741 Ambiguous variable name: `l`
+bench/results/2026-10-11-community-rtx3090-5600x-arena-pin-by-need/strata_ab2.py:245:27: E741 Ambiguous variable name: `l`
+bench/results/2026-10-11-community-rtx3090-5600x-arena-pin-by-need/strata_ab2.py:313:31: E741 Ambiguous variable name: `l`
+bench/results/2026-10-12-p40-sm61-kernels/bench.py:6:1: E401 [*] Multiple imports on one line
+bench/results/2026-10-12-p40-sm61-kernels/bench.py:7:38: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-12-p40-sm61-kernels/bench.py:11:28: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-12-p40-sm61-kernels/bench.py:16:20: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-12-p40-sm61-kernels/bench.py:16:80: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-12-p40-sm61-kernels/bench.py:21:49: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-12-p40-sm61-kernels/bench.py:23:24: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-12-p40-sm61-kernels/bench.py:23:89: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-12-p40-sm61-kernels/bench.py:23:114: E741 Ambiguous variable name: `l`
+bench/results/2026-10-12-p40-sm61-kernels/bench.py:23:125: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-12-p40-sm61-kernels/bench.py:24:17: E701 Multiple statements on one line (colon)
+bench/results/2026-10-12-p40-sm61-kernels/bench.py:24:54: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-12-p40-sm61-kernels/bench.py:25:27: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-12-p40-sm61-kernels/equal_check.py:4:1: E401 [*] Multiple imports on one line
+bench/results/2026-10-12-p40-sm61-kernels/equal_check.py:5:18: E702 Multiple statements on one line (semicolon)
+bench/results/2026-10-12-p40-sm61-kernels/equal_check.py:9:28: E702 Multiple statements on one line (semicolon)
+integrations/harness/_bridge.py:25:8: F401 [*] `argparse` imported but unused
+integrations/harness/_bridge.py:30:8: F401 [*] `shutil` imported but unused
+integrations/harness/_bridge.py:31:8: F401 [*] `signal` imported but unused
+integrations/harness/_bridge.py:33:8: F401 [*] `sys` imported but unused
+integrations/harness/_bridge.py:34:8: F401 [*] `tempfile` imported but unused
+integrations/harness/_bridge.py:151:35: E741 Ambiguous variable name: `l`
+integrations/harness/bridge_e2e.py:146:35: E741 Ambiguous variable name: `l`
+integrations/harness/bridge_tests.py:274:19: F541 [*] f-string without any placeholders
+integrations/harness/tool_flow_e2e.py:47:8: F401 [*] `signal` imported but unused
+integrations/harness/tool_flow_e2e.py:663:9: F841 Local variable `peer` is assigned to but never used
+metal/setup_mac.py:25:8: F401 [*] `platform` imported but unused
+metal/tests/serve_probe.py:25:7: F821 Undefined name `json`
+metal/tests/serve_probe.py:27:9: F821 Undefined name `json`
+metal/tests/serve_probe.py:32:20: F821 Undefined name `json`
+metal/tests/serve_probe.py:39:15: F821 Undefined name `json`
+metal/tests/serve_probe.py:45:15: F821 Undefined name `json`
+metal/tools/chat_tokens.py:5:1: E401 [*] Multiple imports on one line
+metal/tools/chat_tokens.py:10:1: E402 Module level import not at top of file
+metal/tools/gen_stubs.py:10:1: E401 [*] Multiple imports on one line
+metal/tools/gen_stubs.py:29:23: E701 Multiple statements on one line (colon)
+metal/tools/gen_stubs.py:30:23: E701 Multiple statements on one line (colon)
+metal/tools/gen_stubs.py:32:36: E702 Multiple statements on one line (semicolon)
+metal/tools/gen_stubs.py:35:19: E701 Multiple statements on one line (colon)
+metal/tools/gen_stubs.py:43:23: E701 Multiple statements on one line (colon)
+metal/tools/gen_stubs.py:46:22: E701 Multiple statements on one line (colon)
+metal/tools/gen_stubs.py:50:21: E701 Multiple statements on one line (colon)
+metal/tools/gen_stubs.py:57:26: E702 Multiple statements on one line (semicolon)
+metal/tools/gen_stubs.py:69:35: E702 Multiple statements on one line (semicolon)
+metal/tools/gen_stubs.py:75:13: E701 Multiple statements on one line (colon)
+metal/tools/gen_stubs.py:77:14: E701 Multiple statements on one line (colon)
+metal/tools/gen_stubs.py:82:21: E701 Multiple statements on one line (colon)
+metal/tools/gen_stubs.py:95:35: E701 Multiple statements on one line (colon)
+metal/tools/gen_stubs.py:95:44: E702 Multiple statements on one line (semicolon)
+metal/tools/gen_stubs.py:95:56: E702 Multiple statements on one line (semicolon)
+metal/tools/gen_stubs.py:97:13: E701 Multiple statements on one line (colon)
+metal/tools/gen_stubs.py:100:31: E701 Multiple statements on one line (colon)
+metal/tools/gen_stubs.py:101:42: E701 Multiple statements on one line (colon)
+metal/tools/gen_stubs.py:103:58: E701 Multiple statements on one line (colon)
+metal/tools/gen_stubs.py:106:18: E701 Multiple statements on one line (colon)
+metal/tools/gen_stubs.py:113:42: E701 Multiple statements on one line (colon)
+metal/tools/gen_stubs.py:114:13: E701 Multiple statements on one line (colon)
+metal/tools/gen_stubs.py:117:18: E701 Multiple statements on one line (colon)
+metal/tools/gen_stubs.py:121:100: E701 Multiple statements on one line (colon)
+metal/tools/gen_stubs.py:131:19: E701 Multiple statements on one line (colon)
+metal/tools/gen_stubs.py:140:19: E702 Multiple statements on one line (semicolon)
+metal/tools/gen_stubs.py:142:23: E701 Multiple statements on one line (colon)
+metal/tools/gen_stubs.py:145:22: E701 Multiple statements on one line (colon)
+metal/tools/gen_stubs.py:159:29: E702 Multiple statements on one line (semicolon)
+metal/tools/gen_stubs.py:163:23: E701 Multiple statements on one line (colon)
+metal/tools/gen_stubs.py:182:19: E701 Multiple statements on one line (colon)
+metal/tools/gen_stubs.py:183:17: E701 Multiple statements on one line (colon)
+metal/tools/stream_experts.py:36:9: E741 Ambiguous variable name: `l`
+metal/tools/stream_experts.py:71:13: E741 Ambiguous variable name: `l`
+metal/tools/stream_experts.py:72:31: E702 Multiple statements on one line (semicolon)
+metal/tools/stream_experts.py:73:31: E702 Multiple statements on one line (semicolon)
+metal/tools/stream_experts.py:74:31: E702 Multiple statements on one line (semicolon)
+metal/tools/stream_experts.py:82:17: E741 Ambiguous variable name: `l`
+packaging/collect_libs.py:40:1: E402 Module level import not at top of file
+packaging/make_local_feed.py:24:8: F401 [*] `json` imported but unused
+packaging/package_terminal.py:491:5: F841 Local variable `ext` is assigned to but never used
+serve/runconfig.py:13:8: F401 [*] `os` imported but unused
+serve/server.py:36:8: F401 [*] `ctypes` imported but unused
+serve/server.py:5067:9: F841 Local variable `busy` is assigned to but never used
+serve/server.py:5492:32: E701 Multiple statements on one line (colon)
+serve/server.py:8268:5: E731 Do not assign a `lambda` expression, use a `def`
+serve/test_cache_drop.py:1:1: E401 [*] Multiple imports on one line
+serve/test_cache_drop.py:30:13: E731 Do not assign a `lambda` expression, use a `def`
+serve/test_control_cancel.py:18:13: E741 Ambiguous variable name: `l`
+serve/test_ds_pictures.py:4:8: F401 [*] `os` imported but unused
+serve/test_dsv41.py:377:41: E741 Ambiguous variable name: `l`
+serve/test_fatal_recovery.py:36:47: E702 Multiple statements on one line (semicolon)
+serve/test_fatal_recovery.py:37:38: E702 Multiple statements on one line (semicolon)
+serve/test_fatal_recovery.py:39:32: E702 Multiple statements on one line (semicolon)
+serve/test_fatal_recovery.py:42:27: E702 Multiple statements on one line (semicolon)
+serve/test_fatal_recovery.py:42:72: E702 Multiple statements on one line (semicolon)
+serve/test_fatal_recovery.py:45:33: E702 Multiple statements on one line (semicolon)
+serve/test_fatal_recovery.py:50:49: E701 Multiple statements on one line (colon)
+serve/test_fatal_recovery.py:55:24: E702 Multiple statements on one line (semicolon)
+serve/test_fatal_recovery.py:56:43: E701 Multiple statements on one line (colon)
+serve/test_fatal_recovery.py:60:37: E702 Multiple statements on one line (semicolon)
+serve/test_fatal_recovery.py:62:38: E702 Multiple statements on one line (semicolon)
+serve/test_fatal_recovery.py:64:26: E702 Multiple statements on one line (semicolon)
+serve/test_fatal_recovery.py:64:48: E702 Multiple statements on one line (semicolon)
+serve/test_fatal_recovery.py:71:64: E701 Multiple statements on one line (colon)
+serve/test_fatal_recovery.py:73:42: E702 Multiple statements on one line (semicolon)
+serve/test_fatal_recovery.py:74:71: E701 Multiple statements on one line (colon)
+serve/test_fatal_recovery.py:77:71: E701 Multiple statements on one line (colon)
+serve/test_fatal_recovery.py:79:28: E702 Multiple statements on one line (semicolon)
+serve/test_fatal_recovery.py:79:48: E702 Multiple statements on one line (semicolon)
+serve/test_fatal_recovery.py:82:43: E701 Multiple statements on one line (colon)
+serve/test_fatal_recovery.py:91:19: E702 Multiple statements on one line (semicolon)
+serve/test_fatal_recovery.py:91:30: E702 Multiple statements on one line (semicolon)
+serve/test_fatal_recovery.py:91:52: E702 Multiple statements on one line (semicolon)
+serve/test_fatal_recovery.py:91:99: E702 Multiple statements on one line (semicolon)
+serve/test_fatal_recovery.py:93:33: E702 Multiple statements on one line (semicolon)
+serve/test_fatal_recovery.py:94:48: E702 Multiple statements on one line (semicolon)
+serve/test_fatal_recovery.py:105:31: E702 Multiple statements on one line (semicolon)
+serve/test_fatal_recovery.py:106:43: E701 Multiple statements on one line (colon)
+serve/test_fatal_recovery.py:110:43: E701 Multiple statements on one line (colon)
+serve/test_fatal_recovery.py:114:24: E702 Multiple statements on one line (semicolon)
+serve/test_fatal_recovery.py:115:43: E701 Multiple statements on one line (colon)
+serve/test_fatal_recovery.py:116:24: E701 Multiple statements on one line (colon)
+serve/test_frontend.py:92:9: F841 Local variable `plain` is assigned to but never used
+serve/test_gpu_roles_server.py:34:55: E741 Ambiguous variable name: `l`
+serve/test_native_tool_parser.py:105:49: E701 Multiple statements on one line (colon)
+serve/test_parallel.py:214:9: E401 [*] Multiple imports on one line
+serve/test_parallel.py:389:20: E702 Multiple statements on one line (semicolon)
+serve/test_parallel.py:631:24: E702 Multiple statements on one line (semicolon)
+serve/test_parallel.py:634:24: E702 Multiple statements on one line (semicolon)
+serve/test_parallel.py:637:24: E702 Multiple statements on one line (semicolon)
+serve/test_parallel.py:640:24: E702 Multiple statements on one line (semicolon)
+serve/test_parallel.py:732:20: E701 Multiple statements on one line (colon)
+serve/test_parallel.py:733:20: E701 Multiple statements on one line (colon)
+serve/test_parallel.py:854:16: F401 [*] `os` imported but unused
+serve/test_parallel_yield.py:255:22: E702 Multiple statements on one line (semicolon)
+serve/test_parallel_yield.py:255:33: E702 Multiple statements on one line (semicolon)
+serve/test_parallel_yield.py:255:45: E702 Multiple statements on one line (semicolon)
+serve/test_ready_timeout.py:43:49: E702 Multiple statements on one line (semicolon)
+serve/test_ready_timeout.py:48:22: E702 Multiple statements on one line (semicolon)
+serve/test_ready_timeout.py:53:32: E702 Multiple statements on one line (semicolon)
+serve/test_ready_timeout.py:56:24: E702 Multiple statements on one line (semicolon)
+serve/test_ready_timeout.py:56:76: E702 Multiple statements on one line (semicolon)
+serve/test_ready_timeout.py:87:40: E702 Multiple statements on one line (semicolon)
+serve/test_ready_timeout.py:97:40: E702 Multiple statements on one line (semicolon)
+serve/test_ready_timeout.py:101:31: E702 Multiple statements on one line (semicolon)
+serve/test_ready_timeout.py:115:44: E702 Multiple statements on one line (semicolon)
+serve/test_ready_timeout.py:120:40: E702 Multiple statements on one line (semicolon)
+serve/test_replicas.py:200:27: E741 Ambiguous variable name: `l`
+serve/test_responses.py:279:16: F401 [*] `time` imported but unused
+serve/test_server.py:25:102: F401 [*] `serve.server.GpuBusy` imported but unused
+serve/test_server.py:555:7: F811 Redefinition of unused `VisionTempFiles` from line 292
+serve/test_server.py:6364:16: F401 [*] `tempfile` imported but unused
+serve/test_session_save_retry.py:24:37: E702 Multiple statements on one line (semicolon)
+serve/test_session_save_retry.py:41:28: E702 Multiple statements on one line (semicolon)
+serve/test_session_save_retry.py:64:24: E702 Multiple statements on one line (semicolon)
+serve/test_session_save_retry.py:65:54: E701 Multiple statements on one line (colon)
+serve/test_session_save_retry.py:73:54: E701 Multiple statements on one line (colon)
+serve/test_session_save_retry.py:89:62: E701 Multiple statements on one line (colon)
+serve/test_session_save_retry.py:99:62: E701 Multiple statements on one line (colon)
+serve/test_session_save_retry.py:112:33: E702 Multiple statements on one line (semicolon)
+serve/test_session_save_retry.py:113:55: E701 Multiple statements on one line (colon)
+serve/test_session_save_retry.py:120:55: E701 Multiple statements on one line (colon)
+serve/test_session_save_retry.py:142:28: E702 Multiple statements on one line (semicolon)
+serve/test_session_save_retry.py:142:54: E702 Multiple statements on one line (semicolon)
+serve/test_session_save_retry.py:148:49: E702 Multiple statements on one line (semicolon)
+serve/test_session_save_retry.py:157:45: E702 Multiple statements on one line (semicolon)
+serve/test_session_save_retry.py:170:34: E702 Multiple statements on one line (semicolon)
+serve/test_session_save_retry.py:171:39: E702 Multiple statements on one line (semicolon)
+serve/test_session_save_retry.py:173:50: E702 Multiple statements on one line (semicolon)
+serve/test_session_save_retry.py:178:26: E702 Multiple statements on one line (semicolon)
+serve/test_session_save_retry.py:178:60: E702 Multiple statements on one line (semicolon)
+serve/test_session_save_retry.py:180:83: E701 Multiple statements on one line (colon)
+serve/test_session_save_retry.py:181:57: E702 Multiple statements on one line (semicolon)
+serve/test_session_save_retry.py:184:29: E702 Multiple statements on one line (semicolon)
+serve/test_session_save_retry.py:185:39: E701 Multiple statements on one line (colon)
+serve/test_session_save_retry.py:187:48: E702 Multiple statements on one line (semicolon)
+serve/test_session_save_retry.py:189:50: E702 Multiple statements on one line (semicolon)
+serve/test_session_save_retry.py:190:63: E702 Multiple statements on one line (semicolon)
+serve/test_session_save_retry.py:192:24: E701 Multiple statements on one line (colon)
+serve/test_slot_alloc.py:93:9: E731 Do not assign a `lambda` expression, use a `def`
+serve/test_stop_holdback.py:26:29: F401 [*] `serve.server` imported but unused
+serve/test_tool_corpus.py:30:4: E741 Ambiguous variable name: `I`
+serve/test_tool_corpus.py:30:10: E741 Ambiguous variable name: `O`
+serve/test_web_badges.py:7:8: F401 [*] `re` imported but unused
+setup.py:69:1: E402 Module level import not at top of file
+setup.py:70:1: E402 Module level import not at top of file
+setup.py:71:1: E402 Module level import not at top of file
+setup.py:72:1: E402 Module level import not at top of file
+setup.py:73:1: E402 Module level import not at top of file
+setup.py:74:1: E402 Module level import not at top of file
+setup.py:3598:41: E741 Ambiguous variable name: `l`
+setup.py:8618:10: F841 Local variable `meta` is assigned to but never used
+setup.py:8713:36: E741 Ambiguous variable name: `l`
+setup.py:9577:36: F541 [*] f-string without any placeholders
+strata_cli/bench_standard.py:1191:9: F541 [*] f-string without any placeholders
+strata_cli/bench_standard.py:1194:9: F541 [*] f-string without any placeholders
+strata_cli/bench_standard.py:1195:9: F541 [*] f-string without any placeholders
+strata_cli/cli.py:24:1: E402 Module level import not at top of file
+strata_cli/cli.py:25:1: E402 Module level import not at top of file
+strata_cli/cli.py:26:1: E402 Module level import not at top of file
+strata_cli/cli.py:27:1: E402 Module level import not at top of file
+strata_cli/cli.py:42:12: F401 [*] `strata_cli` imported but unused
+strata_cli/detail_dashboard.py:11:18: F401 [*] `rich.box` imported but unused
+strata_cli/launch/access.py:22:40: F401 [*] `strata_cli.launch.settings.ACCESS_KINDS` imported but unused
+strata_cli/launch/app.py:9:8: F401 [*] `json` imported but unused
+strata_cli/launch/app.py:16:23: F401 [*] `rich.text.Text` imported but unused
+strata_cli/launch/app.py:428:56: F401 [*] `strata_cli.launch.runner.Runner` imported but unused
+strata_cli/launch/cmd.py:10:8: F401 [*] `threading` imported but unused
+strata_cli/launch/cmd.py:12:20: F401 [*] `typing.Any` imported but unused
+strata_cli/launch/cmd.py:492:43: F401 [*] `strata_cli.launch.store` imported but unused
+strata_cli/launch/cmd.py:924:35: F401 [*] `strata_cli.launch.access` imported but unused
+strata_cli/launch/harness.py:15:8: F401 [*] `re` imported but unused
+strata_cli/launch/monitor_ext.py:20:29: F401 [*] `textual.binding.Binding` imported but unused
+strata_cli/launch/params.py:194:9: F841 Local variable `shown` is assigned to but never used
+strata_cli/launch/runner.py:1242:47: E741 Ambiguous variable name: `l`
+strata_cli/launch/screens.py:11:8: F401 [*] `shutil` imported but unused
+strata_cli/launch/screens.py:12:8: F401 [*] `sys` imported but unused
+strata_cli/launch/screens.py:13:8: F401 [*] `threading` imported but unused
+strata_cli/launch/screens.py:15:20: F401 [*] `typing.Any` imported but unused
+strata_cli/launch/widgets.py:13:36: F401 [*] `dataclasses.field` imported but unused
+strata_cli/tune_commands.py:12:8: F401 [*] `time` imported but unused
+strata_cli/tune_commands.py:57:5: E741 Ambiguous variable name: `l`
+strata_cli/tune_commands.py:175:69: F401 [*] `strata_control.tune_knobs` imported but unused
+strata_cli/tune_commands.py:175:81: F401 [*] `strata_control.tune_machine` imported but unused
+strata_cli/tune_commands.py:290:32: F401 [*] `strata_control.autotune` imported but unused
+strata_cli/tune_commands.py:290:51: F401 [*] `strata_control.tune_knobs` imported but unused
+strata_control/components.py:40:8: F401 [*] `os` imported but unused
+strata_control/components.py:41:8: F401 [*] `platform` imported but unused
+strata_control/components.py:48:44: F401 [*] `dataclasses.field` imported but unused
+strata_control/components.py:50:35: F401 [*] `typing.Sequence` imported but unused
+strata_control/components.py:55:1: E402 Module level import not at top of file
+strata_control/dsv41_engine.py:78:32: F401 [*] `strata_control.components` imported but unused
+strata_control/dsv41_fit.py:537:29: E741 Ambiguous variable name: `l`
+strata_control/dsv41_fit.py:726:24: E741 Ambiguous variable name: `l`
+strata_control/dsv41_sets.py:71:18: F841 Local variable `engram_any` is assigned to but never used
+strata_control/engine_component.py:85:13: F541 [*] f-string without any placeholders
+strata_control/engine_component.py:86:13: F541 [*] f-string without any placeholders
+strata_control/models_move.py:423:5: E731 Do not assign a `lambda` expression, use a `def`
+strata_control/offline.py:38:8: F401 [*] `shutil` imported but unused
+strata_control/offline.py:40:21: F401 [*] `pathlib.Path` imported but unused
+strata_control/owner_transport.py:65:16: F541 [*] f-string without any placeholders
+strata_control/presets.py:498:46: F401 [*] `strata_control.tune_knobs` imported but unused
+strata_control/presets.py:501:9: F841 Local variable `args` is assigned to but never used
+strata_control/runtime.py:207:5: F841 Local variable `digest` is assigned to but never used
+strata_control/tune_api.py:29:8: F401 [*] `sys` imported but unused
+strata_control/tune_api.py:33:25: F401 [*] `dataclasses.dataclass` imported but unused
+strata_control/tune_api.py:33:36: F401 [*] `dataclasses.field` imported but unused
+strata_control/tune_engine.py:32:8: F401 [*] `json` imported but unused
+strata_control/tune_engine.py:35:8: F401 [*] `select` imported but unused
+strata_control/tune_engine.py:40:25: F401 [*] `typing.Iterable` imported but unused
+strata_control/tune_history.py:35:25: F401 [*] `typing.Sequence` imported but unused
+strata_control/tune_knobs.py:21:25: F401 [*] `typing.Callable` imported but unused
+strata_control/tune_knobs.py:405:5: F841 Local variable `base_flags` is assigned to but never used
+strata_control/updater.py:905:55: F541 [*] f-string without any placeholders
+strata_control/updater.py:906:36: F541 [*] f-string without any placeholders
+sycl/serve/xe_telemetry.py:83:17: E731 Do not assign a `lambda` expression, use a `def`
+sycl/tools/fixups.py:6:1: E401 [*] Multiple imports on one line
+sycl/tools/fixups.py:6:12: F401 [*] `sys` imported but unused
+sycl/tools/fixups.py:14:33: E702 Multiple statements on one line (semicolon)
+sycl/tools/fixups.py:15:22: E702 Multiple statements on one line (semicolon)
+sycl/tools/fixups.py:17:24: E702 Multiple statements on one line (semicolon)
+sycl/tools/fixups.py:17:38: E702 Multiple statements on one line (semicolon)
+sycl/tools/fixups.py:161:13: E702 Multiple statements on one line (semicolon)
+sycl/tools/fixups.py:161:20: E702 Multiple statements on one line (semicolon)
+sycl/tools/fixups.py:165:17: E701 Multiple statements on one line (colon)
+sycl/tools/fixups.py:165:36: E702 Multiple statements on one line (semicolon)
+sycl/tools/fixups.py:168:31: E702 Multiple statements on one line (semicolon)
+sycl/tools/fixups.py:168:38: E702 Multiple statements on one line (semicolon)
+sycl/tools/fixups.py:169:28: E702 Multiple statements on one line (semicolon)
+sycl/tools/fixups.py:169:39: E702 Multiple statements on one line (semicolon)
+sycl/tools/fixups.py:171:27: E701 Multiple statements on one line (colon)
+sycl/tools/fixups.py:174:30: E701 Multiple statements on one line (colon)
+sycl/tools/fixups.py:178:35: E702 Multiple statements on one line (semicolon)
+sycl/tools/fixups.py:178:46: E702 Multiple statements on one line (semicolon)
+sycl/tools/fixups.py:179:31: E702 Multiple statements on one line (semicolon)
+sycl/tools/fixups.py:179:54: E702 Multiple statements on one line (semicolon)
+sycl/tools/fixups.py:179:65: E702 Multiple statements on one line (semicolon)
+sycl/tools/fixups.py:186:30: E701 Multiple statements on one line (colon)
+sycl/tools/fixups.py:266:26: E701 Multiple statements on one line (colon)
+sycl/tools/gpustat.py:19:1: E401 [*] Multiple imports on one line
+sycl/tools/gpustat.py:45:33: E741 Ambiguous variable name: `l`
+sycl/tools/gpustat.py:73:24: E702 Multiple statements on one line (semicolon)
+sycl/tools/gpustat.py:99:23: E702 Multiple statements on one line (semicolon)
+sycl/tools/gpustat.py:100:22: E701 Multiple statements on one line (colon)
+sycl/tools/gpustat.py:115:51: E741 Ambiguous variable name: `l`
+sycl/tools/gpustat.py:121:13: E731 Do not assign a `lambda` expression, use a `def`
+sycl/tools/gpustat.py:132:14: E702 Multiple statements on one line (semicolon)
+sycl/tools/gpustat.py:134:23: E702 Multiple statements on one line (semicolon)
+sycl/tools/gpustat.py:136:26: E702 Multiple statements on one line (semicolon)
+sycl/tools/gpustat.py:136:28: F841 Local variable `dt` is assigned to but never used
+sycl/tools/gpustat.py:153:31: E702 Multiple statements on one line (semicolon)
+sycl/tools/gpustat.py:176:33: E701 Multiple statements on one line (colon)
+sycl/tools/gpustat.py:177:29: E702 Multiple statements on one line (semicolon)
+sycl/tools/merge_upstream.py:2:1: E401 [*] Multiple imports on one line
+sycl/tools/merge_upstream.py:5:1: E731 Do not assign a `lambda` expression, use a `def`
+sycl/tools/merge_upstream.py:8:31: E701 Multiple statements on one line (colon)
+sycl/tools/merge_upstream.py:16:34: E701 Multiple statements on one line (colon)
+sycl/tools/merge_upstream.py:16:60: E702 Multiple statements on one line (semicolon)
+sycl/tools/merge_upstream.py:20:68: E702 Multiple statements on one line (semicolon)
+sycl/tools/merge_upstream.py:23:102: E702 Multiple statements on one line (semicolon)
+sycl/tools/merge_upstream.py:26:56: E702 Multiple statements on one line (semicolon)
+sycl/tools/merge_upstream.py:26:105: E702 Multiple statements on one line (semicolon)
+sycl/tools/merge_upstream.py:26:126: E702 Multiple statements on one line (semicolon)
+sycl/tools/merge_upstream.py:26:149: E702 Multiple statements on one line (semicolon)
+sycl/tools/merge_upstream.py:28:51: E702 Multiple statements on one line (semicolon)
+sycl/tools/merge_upstream.py:30:22: E701 Multiple statements on one line (colon)
+sycl/tools/merge_upstream.py:30:57: E702 Multiple statements on one line (semicolon)
+sycl/tools/merge_upstream.py:31:25: E702 Multiple statements on one line (semicolon)
+sycl/tools/merge_upstream.py:31:42: E702 Multiple statements on one line (semicolon)
+sycl/tools/merge_upstream.py:33:5: E731 Do not assign a `lambda` expression, use a `def`
+sycl/tools/merge_upstream.py:35:35: E702 Multiple statements on one line (semicolon)
+tests/sycl/test_intel_two_card_spec.py:7:8: F401 [*] `json` imported but unused
+tests/sycl/test_intel_two_card_spec.py:134:5: F841 Local variable `seen` is assigned to but never used
+tests/terminal/launch_previews.py:11:8: F401 [*] `io` imported but unused
+tests/terminal/launch_previews.py:12:8: F401 [*] `os` imported but unused
+tests/terminal/launch_previews.py:21:26: F401 [*] `rich.console.Console` imported but unused
+tests/terminal/lifecycle_matrix.py:369:83: E702 Multiple statements on one line (semicolon)
+tests/terminal/lifecycle_matrix.py:585:26: E702 Multiple statements on one line (semicolon)
+tests/terminal/lifecycle_matrix.py:605:69: E702 Multiple statements on one line (semicolon)
+tests/terminal/lifecycle_matrix.py:667:9: E401 [*] Multiple imports on one line
+tests/terminal/test_archive_gaps.py:5:8: F401 [*] `json` imported but unused
+tests/terminal/test_archive_gaps.py:7:8: F401 [*] `stat` imported but unused
+tests/terminal/test_bench_community_amd.py:10:8: F401 [*] `sys` imported but unused
+tests/terminal/test_bench_standard.py:7:8: F401 [*] `http.client` imported but unused
+tests/terminal/test_bench_standard.py:21:24: F401 [*] `strata_cli.bench` imported but unused
+tests/terminal/test_bench_standard.py:876:137: F841 Local variable `start` is assigned to but never used
+tests/terminal/test_bundle_tools_paths.py:11:8: F401 [*] `glob` imported but unused
+tests/terminal/test_cloudflared_find.py:8:8: F401 [*] `sys` imported but unused
+tests/terminal/test_cpu_topology.py:5:8: F401 [*] `os` imported but unused
+tests/terminal/test_cpu_topology.py:6:8: F401 [*] `sys` imported but unused
+tests/terminal/test_download_integrity.py:198:9: F841 Local variable `out` is assigned to but never used
+tests/terminal/test_drafting.py:241:91: E741 Ambiguous variable name: `l`
+tests/terminal/test_drafting.py:462:24: F841 Local variable `home` is assigned to but never used
+tests/terminal/test_dsv41_fit.py:47:47: E741 Ambiguous variable name: `l`
+tests/terminal/test_dsv41_fit.py:71:56: E741 Ambiguous variable name: `l`
+tests/terminal/test_dsv41_tui_items.py:212:13: F841 Local variable `old` is assigned to but never used
+tests/terminal/test_dsv41_tui_items.py:273:17: F841 Local variable `real` is assigned to but never used
+tests/terminal/test_engine_smoke.py:5:8: F401 [*] `sys` imported but unused
+tests/terminal/test_file_in_use.py:21:27: E741 Ambiguous variable name: `l`
+tests/terminal/test_file_in_use.py:23:27: E741 Ambiguous variable name: `l`
+tests/terminal/test_flow2_022.py:153:17: F541 [*] f-string without any placeholders
+tests/terminal/test_flow2_022.py:348:100: F841 Local variable `spawn` is assigned to but never used
+tests/terminal/test_install_engine_file.py:5:21: F401 [*] `pathlib.Path` imported but unused
+tests/terminal/test_install_engine_file.py:11:41: F401 [*] `tests.terminal.test_updater.PLATFORM` imported but unused
+tests/terminal/test_issues_022.py:76:29: F401 [*] `setup_mac` imported but unused
+tests/terminal/test_launch.py:399:39: F401 [*] `strata_cli.launch.cmd` imported but unused
+tests/terminal/test_launch.py:575:24: F841 Local variable `h` is assigned to but never used
+tests/terminal/test_launch.py:627:46: F401 [*] `strata_cli.launch.runner.apply_cards` imported but unused
+tests/terminal/test_launch_monitor.py:112:24: F841 Local variable `home` is assigned to but never used
+tests/terminal/test_launch_tui.py:6:8: F401 [*] `json` imported but unused
+tests/terminal/test_launch_tui.py:8:8: F401 [*] `threading` imported but unused
+tests/terminal/test_launch_tui.py:11:21: F401 [*] `pathlib.Path` imported but unused
+tests/terminal/test_launch_tui.py:15:51: F401 [*] `strata_cli.launch.app.run_monitor` imported but unused
+tests/terminal/test_launch_tui.py:228:31: E741 Ambiguous variable name: `l`
+tests/terminal/test_launch_tui.py:234:30: E741 Ambiguous variable name: `l`
+tests/terminal/test_launch_tui.py:249:34: E741 Ambiguous variable name: `l`
+tests/terminal/test_launch_tui.py:252:38: E741 Ambiguous variable name: `l`
+tests/terminal/test_launch_tui.py:254:54: E741 Ambiguous variable name: `l`
+tests/terminal/test_launch_tui.py:280:88: F841 Local variable `pi` is assigned to but never used
+tests/terminal/test_launch_tui.py:441:31: E741 Ambiguous variable name: `l`
+tests/terminal/test_launch_tui.py:527:31: E741 Ambiguous variable name: `l`
+tests/terminal/test_launch_tui_walk.py:8:8: F401 [*] `os` imported but unused
+tests/terminal/test_launch_tui_walk.py:13:39: F401 [*] `strata_cli.launch.store` imported but unused
+tests/terminal/test_launch_tui_walk.py:16:50: F401 [*] `tests.terminal.launch_support.HW_24` imported but unused
+tests/terminal/test_make_guard.py:9:8: F401 [*] `sys` imported but unused
+tests/terminal/test_mixed_vendors.py:7:8: F401 [*] `os` imported but unused
+tests/terminal/test_mixed_vendors.py:8:8: F401 [*] `sys` imported but unused
+tests/terminal/test_models_move.py:363:44: E741 Ambiguous variable name: `l`
+tests/terminal/test_monitor_classic.py:7:8: F401 [*] `time` imported but unused
+tests/terminal/test_owner_transport.py:23:8: F401 [*] `time` imported but unused
+tests/terminal/test_procs.py:59:23: E702 Multiple statements on one line (semicolon)
+tests/terminal/test_procs.py:80:23: E702 Multiple statements on one line (semicolon)
+tests/terminal/test_procs.py:92:23: E702 Multiple statements on one line (semicolon)
+tests/terminal/test_procs.py:101:23: E702 Multiple statements on one line (semicolon)
+tests/terminal/test_procs.py:102:33: E702 Multiple statements on one line (semicolon)
+tests/terminal/test_progress_words.py:141:20: F401 [*] `os` imported but unused
+tests/terminal/test_release_keys.py:12:36: F401 [*] `strata_control.feed` imported but unused
+tests/terminal/test_round8_fixes.py:6:8: F401 [*] `os` imported but unused
+tests/terminal/test_runtime.py:1339:47: F401 [*] `strata_control.journal` imported but unused
+tests/terminal/test_runtime.py:1339:81: F401 [*] `strata_control.profiles` imported but unused
+tests/terminal/test_setup_failure_words.py:30:9: E401 [*] Multiple imports on one line
+tests/terminal/test_terminal_polish.py:4:8: F401 [*] `json` imported but unused
+tests/terminal/test_tui_stress.py:34:67: F841 Local variable `run` is assigned to but never used
+tests/terminal/test_tui_stress.py:103:9: E731 Do not assign a `lambda` expression, use a `def`
+tests/terminal/test_tuiqa_browser.py:15:31: F401 [*] `strata_cli.launch.cmd` imported but unused
+tests/terminal/test_tuiqa_launch.py:17:35: F401 [*] `strata_cli.launch.app.Ctx` imported but unused
+tests/terminal/test_tuiqa_launch.py:18:39: F401 [*] `strata_cli.launch.widgets.Glyphs` imported but unused
+tests/terminal/test_tuiqa_version.py:26:9: E731 Do not assign a `lambda` expression, use a `def`
+tests/terminal/test_tuiqa_wizard.py:16:43: F401 [*] `tests.terminal.launch_support.HW_12` imported but unused
+tests/terminal/test_tuiqa_wizard.py:17:79: F401 [*] `tests.terminal.test_launch_tui.typed` imported but unused
+tests/terminal/test_update_feed.py:11:22: F401 [*] `unittest.mock` imported but unused
+tests/terminal/test_updater.py:629:9: F841 Local variable `entry` is assigned to but never used
+tests/terminal/update_fixture.py:8:8: F401 [*] `json` imported but unused
+tests/tuning/test_autotune.py:121:9: E731 Do not assign a `lambda` expression, use a `def`
+tests/tuning/test_autotune.py:243:9: F841 Local variable `counter` is assigned to but never used
+tests/tuning/test_autotune.py:257:9: F841 Local variable `calls` is assigned to but never used
+tests/tuning/test_autotune.py:322:9: E731 Do not assign a `lambda` expression, use a `def`
+tests/tuning/test_autotune.py:332:9: F841 Local variable `n` is assigned to but never used
+tests/tuning/test_autotune.py:367:9: F841 Local variable `wins` is assigned to but never used
+tests/tuning/test_autotune.py:414:9: E731 Do not assign a `lambda` expression, use a `def`
+tests/tuning/test_components.py:20:8: F401 [*] `json` imported but unused
+tests/tuning/test_offline.py:20:8: F401 [*] `os` imported but unused
+tests/tuning/test_presets.py:6:8: F401 [*] `json` imported but unused
+tests/tuning/test_session.py:13:28: F401 [*] `strata_control.tune_session` imported but unused
+tests/tuning/test_session.py:92:9: F841 Local variable `before` is assigned to but never used
+tests/tuning/test_tune_api.py:18:8: F401 [*] `tempfile` imported but unused
+tests/tuning/test_tune_engine.py:15:8: F401 [*] `os` imported but unused
+tests/tuning/test_tune_engine.py:16:8: F401 [*] `stat` imported but unused
+tests/tuning/test_tune_history.py:16:8: F401 [*] `textwrap` imported but unused
+tools/arc/ab.py:9:1: E401 [*] Multiple imports on one line
+tools/arc/ab.py:9:24: F401 [*] `os` imported but unused
+tools/arc/ab.py:34:30: E701 Multiple statements on one line (colon)
+tools/arc/ab.py:35:38: E701 Multiple statements on one line (colon)
+tools/arc/ab.py:36:24: E701 Multiple statements on one line (colon)
+tools/arc/ab.py:46:40: E701 Multiple statements on one line (colon)
+tools/arc/ab.py:57:22: E701 Multiple statements on one line (colon)
+tools/arc/ab.py:59:33: E701 Multiple statements on one line (colon)
+tools/arc/ab.py:62:23: E702 Multiple statements on one line (semicolon)
+tools/arc/ab.py:66:33: E702 Multiple statements on one line (semicolon)
+tools/arc/b.py:10:1: E401 [*] Multiple imports on one line
+tools/arc/b.py:48:65: E741 Ambiguous variable name: `l`
+tools/arc/b.py:54:68: E702 Multiple statements on one line (semicolon)
+tools/arc/b.py:58:17: E741 Ambiguous variable name: `l`
+tools/arc/b.py:60:40: E701 Multiple statements on one line (colon)
+tools/arc/b.py:61:48: E701 Multiple statements on one line (colon)
+tools/arc/b.py:63:30: E701 Multiple statements on one line (colon)
+tools/arc/b.py:64:34: E701 Multiple statements on one line (colon)
+tools/arc/b.py:65:38: E701 Multiple statements on one line (colon)
+tools/arc/b.py:66:37: E701 Multiple statements on one line (colon)
+tools/arc/b.py:82:12: E701 Multiple statements on one line (colon)
+tools/arc/b.py:82:37: E702 Multiple statements on one line (semicolon)
+tools/arc/b.py:83:25: E701 Multiple statements on one line (colon)
+tools/arc/b.py:84:12: E701 Multiple statements on one line (colon)
+tools/arc/b.py:85:41: E701 Multiple statements on one line (colon)
+tools/batch_groups_cache_test.py:13:1: E401 [*] Multiple imports on one line
+tools/batch_groups_cache_test.py:17:40: E702 Multiple statements on one line (semicolon)
+tools/batch_groups_cache_test.py:18:1: E402 Module level import not at top of file
+tools/batch_groups_cache_test.py:19:1: E402 Module level import not at top of file
+tools/batch_interleave_test.py:28:1: E401 [*] Multiple imports on one line
+tools/batch_interleave_test.py:28:24: F401 [*] `os` imported but unused
+tools/batch_interleave_test.py:42:9: E741 Ambiguous variable name: `l`
+tools/batch_interleave_test.py:99:5: E731 Do not assign a `lambda` expression, use a `def`
+tools/batch_interleave_test.py:132:26: E741 Ambiguous variable name: `l`
+tools/batch_interleave_test.py:136:13: E741 Ambiguous variable name: `l`
+tools/batch_interleave_test.py:160:13: E741 Ambiguous variable name: `l`
+tools/batch_interleave_test.py:179:9: E741 Ambiguous variable name: `l`
+tools/batch_interleave_test.py:212:9: E741 Ambiguous variable name: `l`
+tools/batch_interleave_test.py:232:9: E741 Ambiguous variable name: `l`
+tools/batch_interleave_test.py:253:9: E741 Ambiguous variable name: `l`
+tools/batch_interleave_test.py:266:9: E741 Ambiguous variable name: `l`
+tools/batch_interleave_test.py:286:13: E741 Ambiguous variable name: `l`
+tools/batch_interleave_test.py:302:13: E741 Ambiguous variable name: `l`
+tools/batch_interleave_test.py:308:22: E741 Ambiguous variable name: `l`
+tools/batch_interleave_test.py:314:13: E741 Ambiguous variable name: `l`
+tools/batch_interleave_test.py:325:9: E741 Ambiguous variable name: `l`
+tools/batch_test.py:8:1: E401 [*] Multiple imports on one line
+tools/batch_test.py:8:55: F401 [*] `threading` imported but unused
+tools/cancel_park_test.py:14:1: E401 [*] Multiple imports on one line
+tools/cancel_park_test.py:18:40: E702 Multiple statements on one line (semicolon)
+tools/cancel_park_test.py:19:1: E402 Module level import not at top of file
+tools/cancel_park_test.py:20:1: E402 Module level import not at top of file
+tools/cancel_park_test.py:61:43: E702 Multiple statements on one line (semicolon)
+tools/cancel_park_test.py:61:67: E702 Multiple statements on one line (semicolon)
+tools/canonical_xcheck.py:29:8: F401 [*] `struct` imported but unused
+tools/canonical_xcheck.py:42:25: F401 [*] `gguf_writer.dequantize_q2_0` imported but unused
+tools/check_isa_guard.py:192:99: E713 [*] Test for membership should be `not in`
+tools/conversation_cache_disabled.py:17:1: E402 Module level import not at top of file
+tools/conversation_cache_disabled.py:18:1: E402 Module level import not at top of file
+tools/conversation_cache_disabled.py:19:1: E402 Module level import not at top of file
+tools/conversation_cache_disabled.py:20:1: E402 Module level import not at top of file
+tools/conversation_cache_growth.py:16:1: E402 Module level import not at top of file
+tools/conversation_cache_growth.py:17:1: E402 Module level import not at top of file
+tools/conversation_cache_growth.py:18:1: E402 Module level import not at top of file
+tools/conversation_cache_growth.py:19:1: E402 Module level import not at top of file
+tools/conversation_cache_growth.py:20:1: E402 Module level import not at top of file
+tools/conversation_cache_isolation.py:16:1: E402 Module level import not at top of file
+tools/conversation_cache_isolation.py:17:1: E402 Module level import not at top of file
+tools/conversation_cache_isolation.py:18:1: E402 Module level import not at top of file
+tools/conversation_cache_isolation.py:19:1: E402 Module level import not at top of file
+tools/conversation_cache_isolation.py:20:1: E402 Module level import not at top of file
+tools/conversation_cache_isolation.py:21:1: E402 Module level import not at top of file
+tools/conversation_cache_parity.py:14:1: E402 Module level import not at top of file
+tools/conversation_cache_parity.py:15:1: E402 Module level import not at top of file
+tools/conversation_cache_parity.py:16:1: E402 Module level import not at top of file
+tools/conversation_cache_soak.py:15:1: E402 Module level import not at top of file
+tools/conversation_cache_soak.py:16:1: E402 Module level import not at top of file
+tools/conversation_cache_soak.py:17:1: E402 Module level import not at top of file
+tools/conversation_restore_speed.py:77:9: E731 Do not assign a `lambda` expression, use a `def`
+tools/conversation_restore_speed.py:114:5: E731 Do not assign a `lambda` expression, use a `def`
+tools/dflash2/dflash2_ref.py:6:1: E401 [*] Multiple imports on one line
+tools/dflash2/dflash2_ref.py:6:14: F401 [*] `math` imported but unused
+tools/dflash2/dflash2_ref.py:82:13: E741 Ambiguous variable name: `l`
+tools/dflash2/dflash2_ref.py:116:9: F841 Local variable `H` is assigned to but never used
+tools/dflash2/dflash2_ref.py:123:13: E741 Ambiguous variable name: `l`
+tools/dflash2/dflash2_ref.py:138:13: F841 Local variable `c` is assigned to but never used
+tools/dflash2/final_tables.py:1:8: F401 [*] `json` imported but unused
+tools/dflash2/final_tables.py:7:14: F821 Undefined name `walk`
+tools/dflash2/final_tables.py:7:19: F821 Undefined name `A8`
+tools/dflash2/final_tables.py:7:57: F821 Undefined name `names`
+tools/dflash2/final_tables.py:8:14: F821 Undefined name `walk`
+tools/dflash2/final_tables.py:8:19: F821 Undefined name `A4`
+tools/dflash2/final_tables.py:8:57: F821 Undefined name `names`
+tools/dflash2/final_tables.py:9:14: F821 Undefined name `walk`
+tools/dflash2/final_tables.py:9:19: F821 Undefined name `A8`
+tools/dflash2/final_tables.py:9:57: F821 Undefined name `names`
+tools/dflash2/final_tables.py:12:10: F821 Undefined name `names`
+tools/dflash2/final_tables.py:13:9: F821 Undefined name `PROD`
+tools/dflash2/final_tables.py:15:70: F821 Undefined name `PROD`
+tools/dflash2/final_tables.py:15:90: F821 Undefined name `names`
+tools/dflash2/final_tables.py:15:108: F821 Undefined name `PROD`
+tools/dflash2/final_tables.py:15:128: F821 Undefined name `names`
+tools/dflash2/final_tables.py:16:16: F821 Undefined name `PROD`
+tools/dflash2/final_tables.py:16:36: F821 Undefined name `names`
+tools/dflash2/final_tables.py:16:54: F821 Undefined name `PROD`
+tools/dflash2/final_tables.py:16:74: F821 Undefined name `names`
+tools/dflash2/final_tables.py:18:33: F821 Undefined name `PROD`
+tools/dflash2/final_tables.py:18:53: F821 Undefined name `names`
+tools/dflash2/final_tables.py:18:96: F821 Undefined name `PROD`
+tools/dflash2/final_tables.py:18:122: F821 Undefined name `names`
+tools/dflash2/final_tables.py:19:110: F821 Undefined name `PROD`
+tools/dflash2/final_tables.py:19:130: F821 Undefined name `names`
+tools/dflash2/final_tables.py:22:19: E702 Multiple statements on one line (semicolon)
+tools/dflash2/final_tables.py:23:10: F821 Undefined name `names`
+tools/dflash2/final_tables.py:24:14: F821 Undefined name `A8`
+tools/dflash2/final_tables.py:32:20: E702 Multiple statements on one line (semicolon)
+tools/dflash2/final_tables.py:33:10: F821 Undefined name `names`
+tools/dflash2/final_tables.py:34:14: F821 Undefined name `A4`
+tools/dflash2/final_tables.py:44:38: F821 Undefined name `A4`
+tools/dflash2/final_tables.py:44:86: F821 Undefined name `A8`
+tools/dflash2/final_tables.py:44:133: F821 Undefined name `A8`
+tools/dflash2/final_tables.py:44:137: F821 Undefined name `conf_T`
+tools/dflash2/final_tables.py:45:37: F821 Undefined name `A8`
+tools/dflash2/final_tables.py:45:41: F821 Undefined name `conf_T`
+tools/dflash2/final_tables.py:50:18: F821 Undefined name `names`
+tools/dflash2/final_tables.py:51:34: F821 Undefined name `walk`
+tools/dflash2/final_tables.py:52:29: F821 Undefined name `PROD`
+tools/dflash2/final_tables.py:55:47: F821 Undefined name `PROD`
+tools/dflash2/final_tables.py:55:67: F821 Undefined name `names`
+tools/dflash2/final_tables.py:56:34: F821 Undefined name `names`
+tools/dflash2/final_tables.py:56:82: F821 Undefined name `names`
+tools/dflash2/final_tables.py:59:10: F821 Undefined name `names`
+tools/dflash2/final_tables.py:60:26: F821 Undefined name `walk`
+tools/dflash2/final_tables.py:60:31: F821 Undefined name `A8`
+tools/dflash2/final_tables.py:60:38: F821 Undefined name `conf_T`
+tools/dflash2/mk_prompts.py:2:1: E401 [*] Multiple imports on one line
+tools/dflash2/mk_prompts.py:8:1: E402 Module level import not at top of file
+tools/dflash2/mk_prompts.py:9:1: E402 Module level import not at top of file
+tools/dflash2/orch.py:2:1: E401 [*] Multiple imports on one line
+tools/dflash2/orch.py:11:27: E741 Ambiguous variable name: `l`
+tools/dflash2/q8test.py:2:1: E401 [*] Multiple imports on one line
+tools/dflash2/q8test.py:2:19: F401 [*] `time` imported but unused
+tools/dflash2/run_all2.py:2:1: E401 [*] Multiple imports on one line
+tools/dflash2/run_eval.py:3:1: E401 [*] Multiple imports on one line
+tools/dflash2/test_port.py:1:1: E401 [*] Multiple imports on one line
+tools/dflash2/test_port.py:7:44: E702 Multiple statements on one line (semicolon)
+tools/dflash2/test_port.py:8:1: E402 Module level import not at top of file
+tools/dflash2/test_port.py:16:1: E402 Module level import not at top of file
+tools/dflash2/test_port.py:19:43: E702 Multiple statements on one line (semicolon)
+tools/dflash2/test_port.py:22:11: E702 Multiple statements on one line (semicolon)
+tools/dflash2/test_port.py:26:8: E702 Multiple statements on one line (semicolon)
+tools/dflash2/test_port.py:26:15: E702 Multiple statements on one line (semicolon)
+tools/dflash2/test_port.py:41:10: E701 Multiple statements on one line (colon)
+tools/dflash2_pack.py:109:9: E741 Ambiguous variable name: `l`
+tools/dgx_bench.py:124:9: F841 Local variable `r` is assigned to but never used
+tools/dgx_bench.py:213:9: E731 Do not assign a `lambda` expression, use a `def`
+tools/dgx_bench.py:215:9: E731 Do not assign a `lambda` expression, use a `def`
+tools/dgx_bench.py:236:9: E741 Ambiguous variable name: `l`
+tools/dgx_compare.py:83:9: E731 Do not assign a `lambda` expression, use a `def`
+tools/dgx_compare.py:98:11: F541 [*] f-string without any placeholders
+tools/dgx_compare.py:104:9: E731 Do not assign a `lambda` expression, use a `def`
+tools/dgx_compare.py:113:5: E731 Do not assign a `lambda` expression, use a `def`
+tools/dgx_quality.py:8:8: F401 [*] `os` imported but unused
+tools/dgx_smoke.py:20:8: F401 [*] `urllib.request` imported but unused
+tools/dsv41/dense_requant.py:18:8: F401 [*] `pathlib` imported but unused
+tools/dsv41/dense_requant.py:20:8: F401 [*] `sys` imported but unused
+tools/dsv41/dspark_ref.py:22:8: F401 [*] `math` imported but unused
+tools/dsv41/engram_fold.py:148:39: E741 Ambiguous variable name: `l`
+tools/dsv41/engram_iq4nl_bench.py:559:15: F541 [*] f-string without any placeholders
+tools/dsv41/ista_intake.py:26:8: F401 [*] `json` imported but unused
+tools/dsv41/ista_intake.py:27:8: F401 [*] `os` imported but unused
+tools/dsv41/ista_intake.py:30:8: F401 [*] `shutil` imported but unused
+tools/dsv41/ista_intake.py:193:19: E741 Ambiguous variable name: `l`
+tools/dsv41/make_imatrix.py:14:5: E741 Ambiguous variable name: `l`
+tools/dsv41/mkimg.py:5:1: E401 [*] Multiple imports on one line
+tools/dsv41/mkimg.py:13:53: E701 Multiple statements on one line (colon)
+tools/dsv41/mkimg.py:14:21: E701 Multiple statements on one line (colon)
+tools/dsv41/mkimg.py:15:13: E701 Multiple statements on one line (colon)
+tools/dsv41/mkimg.py:31:19: E702 Multiple statements on one line (semicolon)
+tools/dsv41/mkimg.py:34:30: E741 Ambiguous variable name: `l`
+tools/dsv41/mkprompts.py:8:1: E401 [*] Multiple imports on one line
+tools/dsv41/mkprompts.py:28:19: E741 Ambiguous variable name: `l`
+tools/dsv41/ref.py:276:9: E741 Ambiguous variable name: `I`
+tools/dsv41/requant_gguf.py:394:13: F841 Local variable `m` is assigned to but never used
+tools/dsv41/serve_prompts.py:7:1: E401 [*] Multiple imports on one line
+tools/dsv41/serve_prompts.py:11:15: E702 Multiple statements on one line (semicolon)
+tools/dsv41/serve_prompts.py:13:23: E701 Multiple statements on one line (colon)
+tools/dsv41/serve_prompts.py:13:37: E702 Multiple statements on one line (semicolon)
+tools/dsv41/serve_prompts.py:13:57: E702 Multiple statements on one line (semicolon)
+tools/dsv41/win/cachesim.py:22:8: F401 [*] `sys` imported but unused
+tools/dsv41/win/cachesim.py:91:16: E741 Ambiguous variable name: `l`
+tools/dsv41/win/cachesim.py:112:12: F841 Local variable `last` is assigned to but never used
+tools/dsv41/win/cachesim.py:115:16: E741 Ambiguous variable name: `l`
+tools/dsv41/win/cachesim.py:143:43: E741 Ambiguous variable name: `l`
+tools/dsv41/win/cachesim.py:161:16: E741 Ambiguous variable name: `l`
+tools/dsv41/win/cachesim.py:176:16: E741 Ambiguous variable name: `l`
+tools/dsv41/win/cachesim.py:210:16: E741 Ambiguous variable name: `l`
+tools/dsv41/win/cachesim.py:328:35: E741 Ambiguous variable name: `l`
+tools/dsv41/win/cachesim.py:329:119: E741 Ambiguous variable name: `l`
+tools/dsv41/win/cachesim.py:329:142: E741 Ambiguous variable name: `l`
+tools/dsv41/win/cachesim.py:331:33: E741 Ambiguous variable name: `l`
+tools/dsv41/win/h100sim.py:11:8: F401 [*] `io` imported but unused
+tools/dsv41/win/h100sim.py:13:8: F401 [*] `struct` imported but unused
+tools/dsv41/win/h100sim.py:14:8: F401 [*] `sys` imported but unused
+tools/dsv41/win/h100sim.py:27:22: E741 Ambiguous variable name: `l`
+tools/dsv41/win/h100sim.py:32:13: E741 Ambiguous variable name: `l`
+tools/dsv41/win/h100sim.py:36:13: E741 Ambiguous variable name: `l`
+tools/dsv41/win/h100sim.py:48:9: E741 Ambiguous variable name: `l`
+tools/dsv41/win/h100sim.py:105:17: E741 Ambiguous variable name: `l`
+tools/dsv41/win/h100sim.py:108:53: E741 Ambiguous variable name: `l`
+tools/dsv41/win/h100sim.py:113:16: E741 Ambiguous variable name: `l`
+tools/dsv41/win/predsim.py:58:21: E741 Ambiguous variable name: `l`
+tools/dsv41/win/predsim.py:69:25: E741 Ambiguous variable name: `l`
+tools/dsv41/win/predsim.py:77:17: E741 Ambiguous variable name: `l`
+tools/early_close_test.py:6:1: E401 [*] Multiple imports on one line
+tools/gguf_writer.py:206:60: E701 Multiple statements on one line (colon)
+tools/gguf_writer.py:206:82: E702 Multiple statements on one line (semicolon)
+tools/gguf_writer.py:207:51: E701 Multiple statements on one line (colon)
+tools/gguf_writer.py:207:80: E702 Multiple statements on one line (semicolon)
+tools/gguf_writer.py:208:61: E701 Multiple statements on one line (colon)
+tools/gguf_writer.py:208:84: E702 Multiple statements on one line (semicolon)
+tools/gguf_writer.py:213:41: E702 Multiple statements on one line (semicolon)
+tools/gguf_writer.py:226:75: E702 Multiple statements on one line (semicolon)
+tools/idle_gpu_ab.py:56:1: E402 Module level import not at top of file
+tools/idle_gpu_ab.py:73:28: E741 Ambiguous variable name: `l`
+tools/idle_gpu_ab.py:230:20: E741 Ambiguous variable name: `l`
+tools/idle_gpu_ab.py:276:9: F841 Local variable `g` is assigned to but never used
+tools/iq_pack.py:441:78: E741 Ambiguous variable name: `l`
+tools/iq_pack.py:444:9: E741 Ambiguous variable name: `l`
+tools/iq_pack.py:483:64: E741 Ambiguous variable name: `l`
+tools/iq_pack.py:545:9: E741 Ambiguous variable name: `l`
+tools/iq_pack.py:571:9: E741 Ambiguous variable name: `l`
+tools/iq_pack.py:649:21: E741 Ambiguous variable name: `l`
+tools/iq_pack.py:661:21: E741 Ambiguous variable name: `l`
+tools/iq_pack.py:678:17: E741 Ambiguous variable name: `l`
+tools/iq_pack.py:697:65: E713 [*] Test for membership should be `not in`
+tools/iq_pack.py:743:13: E741 Ambiguous variable name: `l`
+tools/iq_pack.py:761:13: E741 Ambiguous variable name: `l`
+tools/logit_bias_english_example.py:14:1: E402 Module level import not at top of file
+tools/logit_bias_english_example.py:15:1: E402 Module level import not at top of file
+tools/logit_bias_english_example.py:16:1: E402 Module level import not at top of file
+tools/logit_bias_http_probe.py:2:1: E401 [*] Multiple imports on one line
+tools/logit_bias_http_probe.py:10:1: E402 Module level import not at top of file
+tools/logit_bias_http_probe.py:11:1: E402 Module level import not at top of file
+tools/logit_bias_http_probe.py:12:1: E402 Module level import not at top of file
+tools/logit_bias_http_probe.py:18:17: E701 Multiple statements on one line (colon)
+tools/logit_bias_http_probe.py:18:36: E702 Multiple statements on one line (semicolon)
+tools/logit_bias_http_probe.py:20:26: E702 Multiple statements on one line (semicolon)
+tools/logit_bias_http_probe.py:20:74: E702 Multiple statements on one line (semicolon)
+tools/logit_bias_http_probe.py:21:25: E701 Multiple statements on one line (colon)
+tools/logit_bias_http_probe.py:25:13: E702 Multiple statements on one line (semicolon)
+tools/logit_bias_http_probe.py:30:24: E701 Multiple statements on one line (colon)
+tools/logit_bias_http_probe.py:36:16: E701 Multiple statements on one line (colon)
+tools/logit_bias_http_probe.py:36:56: E702 Multiple statements on one line (semicolon)
+tools/logit_bias_http_probe.py:43:32: E702 Multiple statements on one line (semicolon)
+tools/logit_bias_http_probe.py:46:61: E701 Multiple statements on one line (colon)
+tools/logit_bias_http_probe.py:46:84: E702 Multiple statements on one line (semicolon)
+tools/logit_bias_http_probe.py:48:10: E701 Multiple statements on one line (colon)
+tools/logit_bias_http_probe.py:48:24: E702 Multiple statements on one line (semicolon)
+tools/logit_bias_http_probe.py:51:19: E702 Multiple statements on one line (semicolon)
+tools/logit_bias_http_probe.py:58:22: E701 Multiple statements on one line (colon)
+tools/logit_bias_http_probe.py:75:27: E702 Multiple statements on one line (semicolon)
+tools/logit_bias_http_probe.py:76:23: E701 Multiple statements on one line (colon)
+tools/logit_bias_http_probe.py:84:20: E702 Multiple statements on one line (semicolon)
+tools/logit_bias_http_probe.py:84:42: E702 Multiple statements on one line (semicolon)
+tools/mtp_fetch.py:233:9: E731 Do not assign a `lambda` expression, use a `def`
+tools/mtp_fetch.py:235:9: E731 Do not assign a `lambda` expression, use a `def`
+tools/mtp_rt.py:105:9: E741 Ambiguous variable name: `l`
+tools/nvfp4_local_pack.py:340:11: F841 Local variable `dim` is assigned to but never used
+tools/nvfp4_local_pack.py:526:20: E741 Ambiguous variable name: `l`
+tools/nvfp4_local_pack.py:545:9: E741 Ambiguous variable name: `l`
+tools/nvfp4_local_pack.py:562:13: E741 Ambiguous variable name: `l`
+tools/nvfp4_local_pack.py:562:40: E702 Multiple statements on one line (semicolon)
+tools/nvfp4_local_pack.py:649:36: E702 Multiple statements on one line (semicolon)
+tools/nvfp4_verify_gguf.py:26:8: F401 [*] `torch` imported but unused
+tools/nvfp4_verify_gguf.py:83:9: F841 Local variable `stem` is assigned to but never used
+tools/nvfp4_verify_gguf.py:85:21: E702 Multiple statements on one line (semicolon)
+tools/nvfp4_verify_gguf.py:87:21: E702 Multiple statements on one line (semicolon)
+tools/nvfp4_verify_gguf.py:89:21: E702 Multiple statements on one line (semicolon)
+tools/pack_layer.py:28:8: F401 [*] `struct` imported but unused
+tools/par/both.py:4:1: E401 [*] Multiple imports on one line
+tools/par/both.py:7:1: E402 Module level import not at top of file
+tools/par/cmp_texts.py:3:1: E401 [*] Multiple imports on one line
+tools/par/e00.py:3:1: E401 [*] Multiple imports on one line
+tools/par/e00.py:24:74: E741 Ambiguous variable name: `l`
+tools/par/e00.py:25:70: E741 Ambiguous variable name: `l`
+tools/par/kl_logits.py:7:22: E702 Multiple statements on one line (semicolon)
+tools/par/kl_logits.py:7:41: E702 Multiple statements on one line (semicolon)
+tools/par/kl_logits.py:7:60: E702 Multiple statements on one line (semicolon)
+tools/par/kl_logits.py:9:29: E702 Multiple statements on one line (semicolon)
+tools/par/kl_logits.py:9:42: E702 Multiple statements on one line (semicolon)
+tools/par/kl_logits.py:14:55: E702 Multiple statements on one line (semicolon)
+tools/par/kl_logits.py:16:58: E702 Multiple statements on one line (semicolon)
+tools/par/kl_logits.py:16:96: E702 Multiple statements on one line (semicolon)
+tools/par/kl_logits.py:16:104: E702 Multiple statements on one line (semicolon)
+tools/par/kl_logits.py:18:31: E702 Multiple statements on one line (semicolon)
+tools/par/my_load.py:3:1: E401 [*] Multiple imports on one line
+tools/par/recon.py:3:1: E401 [*] Multiple imports on one line
+tools/par/recon.py:3:8: F401 [*] `json` imported but unused
+tools/par/recon.py:5:1: E741 Ambiguous variable name: `I`
+tools/par/recon.py:34:33: E741 Ambiguous variable name: `l`
+tools/par/recon.py:48:68: E741 Ambiguous variable name: `l`
+tools/par/recon.py:53:20: E701 Multiple statements on one line (colon)
+tools/par/recon.py:54:20: E701 Multiple statements on one line (colon)
+tools/par/recon.py:55:20: E701 Multiple statements on one line (colon)
+tools/par/recon.py:57:17: E701 Multiple statements on one line (colon)
+tools/par/recon.py:58:17: E701 Multiple statements on one line (colon)
+tools/par/recon.py:59:17: E701 Multiple statements on one line (colon)
+tools/par/recon.py:60:17: E701 Multiple statements on one line (colon)
+tools/par/recon.py:61:17: E701 Multiple statements on one line (colon)
+tools/par/recon.py:62:17: E701 Multiple statements on one line (colon)
+tools/par/recon3.py:4:1: E401 [*] Multiple imports on one line
+tools/par/recon3.py:11:36: E702 Multiple statements on one line (semicolon)
+tools/par/recon3.py:11:69: E702 Multiple statements on one line (semicolon)
+tools/par/recon3.py:11:71: E741 Ambiguous variable name: `I`
+tools/par/recon3.py:11:103: E702 Multiple statements on one line (semicolon)
+tools/par/recon3.py:26:12: E702 Multiple statements on one line (semicolon)
+tools/par/recon3.py:28:23: E702 Multiple statements on one line (semicolon)
+tools/par/recon3.py:28:43: E702 Multiple statements on one line (semicolon)
+tools/par/recon3.py:28:60: E702 Multiple statements on one line (semicolon)
+tools/par/recon3.py:46:14: E702 Multiple statements on one line (semicolon)
+tools/par/recon3.py:61:13: E741 Ambiguous variable name: `l`
+tools/par/sweep.py:8:1: E401 [*] Multiple imports on one line
+tools/par/sweep.py:8:18: F401 [*] `json` imported but unused
+tools/par/sweep.py:44:18: E741 Ambiguous variable name: `l`
+tools/par/sweep.py:46:9: E741 Ambiguous variable name: `l`
+tools/par_analyze.py:16:1: E401 [*] Multiple imports on one line
+tools/par_load.py:26:1: E401 [*] Multiple imports on one line
+tools/par_load.py:26:37: F401 [*] `math` imported but unused
+tools/par_run.py:15:1: E401 [*] Multiple imports on one line
+tools/par_run.py:76:52: E741 Ambiguous variable name: `l`
+tools/par_run.py:207:40: E741 Ambiguous variable name: `l`
+tools/par_run.py:208:39: E741 Ambiguous variable name: `l`
+tools/parking_test.py:9:1: E401 [*] Multiple imports on one line
+tools/q8_dense_gguf.py:80:50: E702 Multiple statements on one line (semicolon)
+tools/q8_dense_gguf.py:81:56: E702 Multiple statements on one line (semicolon)
+tools/q8_dense_gguf.py:82:50: E702 Multiple statements on one line (semicolon)
+tools/q8_dense_gguf.py:112:25: E702 Multiple statements on one line (semicolon)
+tools/q8_dense_gguf.py:113:24: E702 Multiple statements on one line (semicolon)
+tools/q8_dense_gguf.py:115:23: E702 Multiple statements on one line (semicolon)
+tools/q8_dense_gguf.py:116:19: E702 Multiple statements on one line (semicolon)
+tools/quant_bound.py:26:5: E731 Do not assign a `lambda` expression, use a `def`
+tools/quant_quality.py:166:20: E741 Ambiguous variable name: `l`
+tools/qwen35/q36_batch_gate.py:14:1: E401 [*] Multiple imports on one line
+tools/qwen35/q36_batch_gate.py:14:36: F401 [*] `time` imported but unused
+tools/qwen35/q36_cmp_gate.py:2:1: E401 [*] Multiple imports on one line
+tools/qwen35/q36_harness.py:10:1: E401 [*] Multiple imports on one line
+tools/qwen35/q36_harness.py:10:8: F401 [*] `json` imported but unused
+tools/qwen35/q36_harness.py:10:37: F401 [*] `sys` imported but unused
+tools/qwen35/q36_harness.py:14:61: E741 Ambiguous variable name: `l`
+tools/qwen35/q36_harness.py:29:13: E741 Ambiguous variable name: `l`
+tools/qwen35/q36_harness.py:42:13: E741 Ambiguous variable name: `l`
+tools/qwen35/q36_harness.py:62:13: E741 Ambiguous variable name: `l`
+tools/qwen35/q36_harness.py:91:17: E741 Ambiguous variable name: `l`
+tools/qwen35/q36_harness.py:115:13: E741 Ambiguous variable name: `l`
+tools/qwen35/q36_interleave_probe.py:7:1: E401 [*] Multiple imports on one line
+tools/qwen35/q36_interleave_probe.py:32:9: E741 Ambiguous variable name: `l`
+tools/qwen35/q36_interleave_probe.py:40:5: E741 Ambiguous variable name: `l`
+tools/qwen35/q36_interleave_probe.py:50:5: E741 Ambiguous variable name: `l`
+tools/qwen35/q36_lgcmp.py:3:1: E401 [*] Multiple imports on one line
+tools/qwen35/q36_multilingual_prompts.py:3:1: E401 [*] Multiple imports on one line
+tools/qwen35/q36_multilingual_prompts.py:3:13: F401 [*] `json` imported but unused
+tools/qwen35/q36_par_bench.py:11:1: E401 [*] Multiple imports on one line
+tools/qwen35/q36_proto_edge.py:5:1: E401 [*] Multiple imports on one line
+tools/qwen35/q36_proto_edge.py:29:9: E741 Ambiguous variable name: `l`
+tools/qwen35/q36_proto_edge.py:38:24: E741 Ambiguous variable name: `l`
+tools/qwen35/q36_proto_edge.py:39:98: E741 Ambiguous variable name: `l`
+tools/qwen35/q36_proto_edge.py:43:24: E741 Ambiguous variable name: `l`
+tools/qwen35/q36_proto_edge.py:47:5: E741 Ambiguous variable name: `l`
+tools/qwen35/q36_proto_edge.py:52:27: E741 Ambiguous variable name: `l`
+tools/qwen35/q36_proto_edge.py:53:5: E741 Ambiguous variable name: `l`
+tools/qwen35/q36_proto_edge.py:58:27: E741 Ambiguous variable name: `l`
+tools/qwen35/q36_proto_edge.py:59:5: E741 Ambiguous variable name: `l`
+tools/qwen35/q36_proto_edge.py:63:32: E741 Ambiguous variable name: `l`
+tools/qwen35/q36_proto_edge.py:66:25: E741 Ambiguous variable name: `l`
+tools/qwen35/q36_proto_edge.py:67:13: E741 Ambiguous variable name: `l`
+tools/qwen35/q36_proto_edge.py:70:20: E741 Ambiguous variable name: `l`
+tools/qwen35/q36_proto_edge.py:81:25: E741 Ambiguous variable name: `l`
+tools/qwen35/q36_proto_edge.py:82:13: E741 Ambiguous variable name: `l`
+tools/qwen35/q36_proto_edge.py:83:13: E741 Ambiguous variable name: `l`
+tools/qwen35/q36_proto_edge.py:88:25: E741 Ambiguous variable name: `l`
+tools/qwen35/q36_proto_edge.py:90:20: E741 Ambiguous variable name: `l`
+tools/qwen35/q36_proto_edge.py:103:25: E741 Ambiguous variable name: `l`
+tools/qwen35/q36_proto_edge.py:106:25: E741 Ambiguous variable name: `l`
+tools/qwen35/q36_proto_edge.py:107:25: E741 Ambiguous variable name: `l`
+tools/qwen35/q36_serve_handoff.py:8:1: E401 [*] Multiple imports on one line
+tools/qwen35/q36_serve_handoff.py:8:24: F401 [*] `sys` imported but unused
+tools/qwen35/q36_serve_par.py:4:1: E401 [*] Multiple imports on one line
+tools/qwen35/q36_solo_gate.py:4:1: E401 [*] Multiple imports on one line
+tools/qwen35/q36_solo_gate.py:4:36: F401 [*] `time` imported but unused
+tools/qwen35/q36_venc.py:2:1: E401 [*] Multiple imports on one line
+tools/qwen35/q36_venc.py:2:37: F401 [*] `time` imported but unused
+tools/qwen35/q36_venc.py:9:40: E702 Multiple statements on one line (semicolon)
+tools/qwen35/q36_venc.py:16:29: E702 Multiple statements on one line (semicolon)
+tools/qwen35/q36_venc.py:18:24: E702 Multiple statements on one line (semicolon)
+tools/qwen35/q36_venc.py:18:41: E702 Multiple statements on one line (semicolon)
+tools/qwen35/q36_vision_cmp.py:14:1: E401 [*] Multiple imports on one line
+tools/qwen35/q36_vision_cmp.py:44:9: E741 Ambiguous variable name: `l`
+tools/qwen35/q36_vision_cmp.py:120:44: E741 Ambiguous variable name: `l`
+tools/qwen35/q36_vision_proto.py:14:1: E401 [*] Multiple imports on one line
+tools/qwen35/q36_vision_proto.py:14:18: F401 [*] `json` imported but unused
+tools/qwen35/q36_vision_proto.py:24:9: E741 Ambiguous variable name: `l`
+tools/qwen35/q36_vision_serve.py:3:1: E401 [*] Multiple imports on one line
+tools/qwen35/q36_vram_refusal.py:10:1: E401 [*] Multiple imports on one line
+tools/qwen35/q36_vram_refusal.py:57:24: E741 Ambiguous variable name: `l`
+tools/qwen35/q36_vram_refusal.py:58:22: E741 Ambiguous variable name: `l`
+tools/qwen35/q36_vram_refusal.py:62:17: E741 Ambiguous variable name: `l`
+tools/replay_cache_policy.py:30:9: E741 Ambiguous variable name: `l`
+tools/replay_cache_policy.py:60:9: E741 Ambiguous variable name: `l`
+tools/replay_cache_policy.py:79:12: E741 Ambiguous variable name: `l`
+tools/replay_cache_policy.py:92:13: E741 Ambiguous variable name: `l`
+tools/replay_cache_policy.py:116:13: E741 Ambiguous variable name: `l`
+tools/serve_load.py:14:1: E401 [*] Multiple imports on one line
+tools/session_pressure_test.py:11:1: E401 [*] Multiple imports on one line
+tools/session_pressure_test.py:11:34: F401 [*] `time` imported but unused
+tools/session_pressure_test.py:15:40: E702 Multiple statements on one line (semicolon)
+tools/session_pressure_test.py:16:1: E402 Module level import not at top of file
+tools/session_pressure_test.py:17:1: E402 Module level import not at top of file
+tools/session_pressure_test.py:18:1: E402 Module level import not at top of file
+tools/split_serve_check.py:32:8: F401 [*] `statistics` imported but unused
+tools/strata_bench.py:39:8: F401 [*] `shutil` imported but unused
+tools/strata_pack.py:28:8: F401 [*] `struct` imported but unused
+tools/strata_pack.py:318:5: E741 Ambiguous variable name: `O`
+tools/test_bench_eviction.py:95:47: E741 Ambiguous variable name: `l`
+tools/test_dflash2_pack.py:36:5: E731 Do not assign a `lambda` expression, use a `def`
+tools/test_dflash2_pack.py:38:9: E741 Ambiguous variable name: `l`
+tools/test_dflash2_pack.py:106:67: E741 Ambiguous variable name: `l`
+tools/test_dflash2_pack.py:107:45: E741 Ambiguous variable name: `l`
+tools/test_dflash2_pack.py:108:35: E741 Ambiguous variable name: `l`
+tools/test_dflash2_pack.py:119:34: E741 Ambiguous variable name: `l`
+tools/test_dll_closure.py:7:8: F401 [*] `os` imported but unused
+tools/test_gguf_reader_malformed.py:15:22: F401 [*] `unittest.mock` imported but unused
+tools/test_gguf_tqp.py:4:8: F401 [*] `re` imported but unused
+tools/test_iq_pack.py:181:39: E741 Ambiguous variable name: `l`
+tools/test_iq_pack.py:183:39: E741 Ambiguous variable name: `l`
+tools/test_iq_pack.py:186:39: E741 Ambiguous variable name: `l`
+tools/test_iq_pack.py:388:101: E741 Ambiguous variable name: `l`
+tools/test_iq_pack.py:422:9: E741 Ambiguous variable name: `l`
+tools/test_iq_pack.py:445:23: E741 Ambiguous variable name: `l`
+tools/test_iq_pack.py:666:59: E741 Ambiguous variable name: `l`
+tools/test_iq_pack.py:677:44: E741 Ambiguous variable name: `l`
+tools/test_par_load.py:2:1: E401 [*] Multiple imports on one line
+tools/test_par_load.py:5:1: E401 [*] Multiple imports on one line
+tools/test_par_load.py:11:32: E702 Multiple statements on one line (semicolon)
+tools/test_par_load.py:11:52: E702 Multiple statements on one line (semicolon)
+tools/test_par_load.py:13:48: E702 Multiple statements on one line (semicolon)
+tools/test_par_load.py:17:36: E702 Multiple statements on one line (semicolon)
+tools/test_par_load.py:18:108: E702 Multiple statements on one line (semicolon)
+tools/test_par_load.py:19:32: E702 Multiple statements on one line (semicolon)
+tools/test_par_load.py:19:87: E702 Multiple statements on one line (semicolon)
+tools/test_par_load.py:23:117: E702 Multiple statements on one line (semicolon)
+tools/test_par_load.py:26:46: E702 Multiple statements on one line (semicolon)
+tools/test_par_load.py:45:32: E702 Multiple statements on one line (semicolon)
+tools/test_par_load.py:49:44: E702 Multiple statements on one line (semicolon)
+tools/test_par_load.py:53:32: E702 Multiple statements on one line (semicolon)
+tools/test_par_load.py:57:32: E702 Multiple statements on one line (semicolon)
+tools/test_par_load.py:65:65: E702 Multiple statements on one line (semicolon)
+tools/test_setup_bench_tips.py:16:31: F401 [*] `test_setup_hybrid.fake_sys` imported but unused
+tools/test_setup_choices.py:344:9: E731 Do not assign a `lambda` expression, use a `def`
+tools/test_setup_choices.py:709:23: F841 Local variable `out` is assigned to but never used
+tools/test_setup_dl_fix.py:122:36: F401 [*] `test_setup_nvfp4` imported but unused
+tools/test_setup_download.py:418:13: F841 Local variable `real` is assigned to but never used
+tools/test_setup_dsv41.py:11:8: F401 [*] `os` imported but unused
+tools/test_setup_dsv41.py:637:9: E731 Do not assign a `lambda` expression, use a `def`
+tools/test_setup_dsv41.py:717:16: F401 [*] `io` imported but unused
+tools/test_setup_menu.py:223:9: E401 [*] Multiple imports on one line
+tools/test_setup_model_pins.py:140:23: F841 Local variable `out` is assigned to but never used
+tools/test_strata_mcp.py:823:47: F841 Local variable `own` is assigned to but never used
+tools/test_strata_mcp.py:945:9: E401 [*] Multiple imports on one line
+tools/test_strata_mcp.py:973:46: E702 Multiple statements on one line (semicolon)
+tools/test_vision_reader.py:12:19: F401 [*] `types.SimpleNamespace` imported but unused
+tools/trellis/build_swap.py:18:8: F401 [*] `os` imported but unused
+tools/trellis/build_swap.py:120:9: E741 Ambiguous variable name: `l`
+tools/trellis/build_swap.py:139:9: E741 Ambiguous variable name: `l`
+tools/trellis/build_swap.py:208:9: E741 Ambiguous variable name: `l`
+tools/trellis/fetch_orig.py:10:8: F401 [*] `os` imported but unused
+tools/trellis/gyro_error_profile.py:76:17: F841 Local variable `cw` is assigned to but never used
+tools/trellis/gyro_reencode.py:67:26: F841 Local variable `n_exp` is assigned to but never used
+tools/trellis/gyro_reencode.py:88:21: F841 Local variable `same_bytes` is assigned to but never used
+tools/trellis/gyro_reencode.py:96:32: E702 Multiple statements on one line (semicolon)
+tools/trellis/gyro_reencode.py:96:44: E702 Multiple statements on one line (semicolon)
+tools/trellis/gyro_reencode.py:96:62: E702 Multiple statements on one line (semicolon)
+tools/trellis/gyro_reencode.py:96:78: E702 Multiple statements on one line (semicolon)
+tools/trellis/gyro_vs_original.py:87:43: E702 Multiple statements on one line (semicolon)
+tools/trellis/gyro_vs_original.py:89:42: E702 Multiple statements on one line (semicolon)
+tools/trellis/gyro_vs_original.py:95:38: E702 Multiple statements on one line (semicolon)
+tools/trellis/gyro_vs_original.py:96:37: E702 Multiple statements on one line (semicolon)
+tools/trellis/make_corpus.py:59:52: E741 Ambiguous variable name: `l`
+tools/trellis/make_corpus.py:62:14: E741 Ambiguous variable name: `l`
+tools/trellis/make_corpus.py:112:27: E741 Ambiguous variable name: `l`
+tools/trellis/pilot_summary.py:9:27: E741 Ambiguous variable name: `l`
+tools/trellis/proxy_diag_error.py:50:9: E741 Ambiguous variable name: `l`
+tools/trellis/proxy_diag_error.py:87:9: E741 Ambiguous variable name: `l`
+tools/trellis/proxy_ldl.py:52:9: E741 Ambiguous variable name: `l`
+tools/trellis/proxy_ldl.py:84:9: E741 Ambiguous variable name: `l`
